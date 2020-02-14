@@ -23,17 +23,17 @@ See an example https://telegram.me/ZasoItems/19
 ## Developers
 The MPE plugin provides only the interface and the code for its operation. In order to integrate it into third-party plugins, a specific code must be declared in them:
 
-`/--------------------------------------------
-// This is an example to implement MPE:
-//--------------------------------------------
+`   /--------------------------------------------
+    // This is an example to implement MPE:
+    //--------------------------------------------
 
-// A function for myPlugin
-window.plugin.myPlugin.initMPE = function(){
-    // Not launch che code if the MPE plugin there isn't.
-    if(!window.plugin.mpe){ return; }
+    // A function for myPlugin
+    window.plugin.myPlugin.initMPE = function(){
+      // Not launch che code if the MPE plugin there isn't.
+      if(!window.plugin.mpe){ return; }
 
-    // The MPE function to set a MultiProjects type
-    window.plugin.mpe.setMultiProjects({
+      // The MPE function to set a MultiProjects type
+      window.plugin.mpe.setMultiProjects({
         namespace: 'myplugin',
         title: 'Label for My Plugin',
         // Font awesome css class
@@ -53,11 +53,10 @@ window.plugin.myPlugin.initMPE = function(){
             // load data from window.localStorage[window.plugin.myPlugin.KEY_STORAGE]
             // show/add/draw elements in the DOM, layers, variables, etc...
         }
-    });
-}
+      });
+    }
 
-// Insert in the plugin setup
-window.plugin.myPlugin.initMPE();
-
+    // Insert in the plugin setup
+    window.plugin.myPlugin.initMPE();
 `
 
