@@ -23,7 +23,8 @@ See an example https://telegram.me/ZasoItems/19
 ## Developers
 The MPE plugin provides only the interface and the code for its operation. In order to integrate it into third-party plugins, a specific code must be declared in them:
 
-`   /--------------------------------------------
+`
+    //--------------------------------------------
     // This is an example to implement MPE:
     //--------------------------------------------
 
