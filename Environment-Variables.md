@@ -1,10 +1,10 @@
-The IITC build system uses several environment variables to override its work.
+## The IITC build system uses several environment variables to override its work.
 
 ### TRAVIS
 
 This environment variable is automatically added when you start the build via Travis.
 
-If (any) value is specified for variable, it gives access to specifying [`KEYSTORE_PASS`](#keystore_pass), `ALIAS_NAME` and `ALIAS_PASS` values, which allow to specify data for IITC Mobile application signature in environment variables, and `storeFile` application signature key file is set to `"../keystore/android.jks"`
+If (any) value is specified for variable, it gives access to specifying [`KEYSTORE_PASS`](#keystore_pass), [`ALIAS_NAME`](#alias_name) and [`ALIAS_PASS`](#alias_pass) values, which allow to specify data for IITC Mobile application signature in environment variables, and `storeFile` application signature key file is set to `"../keystore/android.jks"`
 
 If no value is specified for a variable, the data for IITC Mobile application signature is read from the `keystore.properties` file.
 
