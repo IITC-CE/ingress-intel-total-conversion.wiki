@@ -27,4 +27,4 @@ The bottom part has a button for backup and restore. You should use backup regul
 
 ### SYNC
 If the plugin**sync** is installed, uniques will be shared with your other devices, that also have sync active. 
-**Please be aware that doing changes on ore than one end at the same time is to be avoided. SYNC will only update every 5 minutes and you might do changes on two ends that interfere.**
+**Please be aware that doing changes on more than one end at the same time is to be avoided. SYNC will only update every 5 minutes and you might do changes on two ends that interfere.**
