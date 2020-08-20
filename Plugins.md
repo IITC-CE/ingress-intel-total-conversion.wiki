@@ -24,3 +24,7 @@ In the upper part of Dialog the number of currently known uniques is displayed.
 The next part lists the portal's names found in the backlog. Click on a name and the map will move there. As explained above all portals that are close by and visible in this view will now be resolved and the list gets updated. So just wait a few seconds until "MAP done" for the list to update.
 
 The bottom part has a button for backup and restore. You should use backup regularly! ^^
+
+### SYNC
+If the plugin**sync** is installed, uniques will be shared with your other devices, that also have sync active. 
+**Please be aware that doing changes on ore than one end at the same time is to be avoided. SYNC will only update every 5 minutes and you might do changes on two ends that interfere.**
