@@ -93,7 +93,7 @@ Disable mouse wheel zoom | jonatkins | Disable the use of mouse wheel to zoom. T
 Plugin | Author | Purpose
 -------|-------------------|------------
 Sync | xelio | Sync data between clients via Google Drive API. Only syncs data from specific plugins (currently: Keys, Bookmarks, Uniques). Sign in via the 'Sync' link. Data is synchronized every 3 minutes.
-[[Uniques](Plugins-Uniques)] | 3ch01c | Allow manual entry of portals visited/captured. Use the 'highlighter-uniques' plugin to show the uniques on the map, and 'sync' to share between multiple browsers or desktop/mobile. It will try and guess which portals you have captured from COMM/portal details, but this will not catch every case.
+[Uniques](Plugins-Uniques) | 3ch01c | Allow manual entry of portals visited/captured. Use the 'highlighter-uniques' plugin to show the uniques on the map, and 'sync' to share between multiple browsers or desktop/mobile. It will try and guess which portals you have captured from COMM/portal details, but this will not catch every case.
 Keys | xelio | Allow manual entry of key counts for each portal. Use the 'keys-on-map' plugin to show the numbers on the map, and 'sync' to share between multiple browsers or desktop/mobile.
 Privacy view on Intel | johnd0e | Hide info from intel which shouldn't leak to players of the other faction.
 
