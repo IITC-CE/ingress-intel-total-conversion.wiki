@@ -10,7 +10,9 @@
 * [[IITC Mobile (Android app)]]
 * [[Installation]]
 * [[Multi Projects Extension]]
-* [[Plugins]] <details><summary>(<i>click to expand </i>)</summary>
+* [[Plugins]] 
+  <details>
+  <summary>(<i>click to expand </i>)</summary>
 
   Cache (Data caching to prevent reloading)
   * [[Cache viewed portals on map]]
