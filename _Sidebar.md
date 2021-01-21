@@ -11,8 +11,7 @@
 * [[Installation]]
 * [[Multi Projects Extension]]
 * [[Plugins]] 
-  <details>
-  <summary>(<i>click to expand </i>)</summary>
+  <details><summary>(<i>click to expand </i>)</summary>
 
   Cache (Data caching to prevent reloading)
   * [[Cache viewed portals on map]]
