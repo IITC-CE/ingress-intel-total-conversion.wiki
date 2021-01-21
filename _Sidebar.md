@@ -92,6 +92,6 @@
   * [[Keys]]
   * [[Uniques|Plugins-Uniques]]
   * [[Privacy view on Intel]]
-</details>
-* [[Plugins loading order]]
-* [[Reporting Bugs]]
+  </details>
+  * [[Plugins loading order]]
+  * [[Reporting Bugs]]
