@@ -10,7 +10,8 @@
 * [[IITC Mobile (Android app)]]
 * [[Installation]]
 * [[Multi Projects Extension]]
-* [[Plugins]]
+* <details><summary>[[Plugins]](<i>click to expand </i>)</summary>
   * [[Uniques|Plugins-Uniques]]
+  </details>
 * [[Plugins loading order]]
 * [[Reporting Bugs]]
