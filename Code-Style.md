@@ -10,7 +10,7 @@ Please follow the these guidelines. Some are just preference, others are good pr
 
 - enforce [semi]colon.
 
-- _'one true [brace-style]'_:
+- _'one true [brace-style]'_ (see also [curly]):
   - opening brace on the same line: `if (blub) {`
   - else clauses: `} else if (blub) {` or `} else {`
 
@@ -33,7 +33,8 @@ Please follow the these guidelines. Some are just preference, others are good pr
 [indent]: https://eslint.org/docs/rules/indent
 [quotes]: https://eslint.org/docs/rules/quotes
 [semi]: https://eslint.org/docs/rules/semi
-[brace-style]: https://eslint.org/docs/rules/brace-style
+[curly]: https://eslint.org/docs/rules/curly#all
+[brace-style]: https://eslint.org/docs/rules/brace-style#1tbs
 [keyword-spacing]: https://eslint.org/docs/rules/keyword-spacing
 [no-trailing-spaces]: https://eslint.org/docs/rules/no-trailing-spaces
 [spaced-comment]: https://eslint.org/docs/rules/spaced-comment
