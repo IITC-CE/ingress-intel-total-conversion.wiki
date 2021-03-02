@@ -33,7 +33,7 @@ Please follow the these guidelines. Some are just preference, others are good pr
 [indent]: https://eslint.org/docs/rules/indent
 [quotes]: https://eslint.org/docs/rules/quotes
 [semi]: https://eslint.org/docs/rules/semi
-[curly]: https://eslint.org/docs/rules/curly#all
+[curly]: https://eslint.org/docs/rules/curly#multi-line
 [brace-style]: https://eslint.org/docs/rules/brace-style#1tbs
 [keyword-spacing]: https://eslint.org/docs/rules/keyword-spacing
 [no-trailing-spaces]: https://eslint.org/docs/rules/no-trailing-spaces
