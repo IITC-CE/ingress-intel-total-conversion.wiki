@@ -31,7 +31,7 @@ Please follow the these guidelines. Some are just preference, others are good pr
   If you editor doesn’t detect those for you, try `grep -nE "[[:space:]]+$" «filename»`
 
 [indent]: https://eslint.org/docs/rules/indent
-[quotes]: https://eslint.org/docs/rules/quotes
+[quotes]: https://eslint.org/docs/rules/quotes#single
 [semi]: https://eslint.org/docs/rules/semi
 [curly]: https://eslint.org/docs/rules/curly#multi-line
 [brace-style]: https://eslint.org/docs/rules/brace-style#1tbs
