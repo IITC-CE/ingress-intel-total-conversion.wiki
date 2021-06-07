@@ -7,7 +7,7 @@ Most data from intel have a timestamp attached.
 
 **Field**: match creation time
 
-**Link**: match creation time or last created field (if alive ?)
+**Link**: match last update: creation time or last created field
 
 **Portal**: match last update: 
  - ✅ link from/to
