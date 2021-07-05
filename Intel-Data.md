@@ -17,6 +17,7 @@ Most data from intel have a timestamp attached.
  - ∼ picture vote (depends)
  - ❌ field (opposite portal)
  - ❌ drone (opposite portal)
- - ❓ history (visited/scout)
+ - ❌ history visited
+ - ❓ history scout
  - ❓ description
  - ❓ scan
