@@ -17,6 +17,7 @@ Map Data
  - ✅ resonator/mod deploy/upgrade
  - ✅ recharge/damage/decay
  - ✅ title/location/picture change
+ - ✅ drone departure/arrival
  - ∼ picture vote (depends)
  - ❌ field (opposite portal)
  - ❌ drone (opposite portal)
