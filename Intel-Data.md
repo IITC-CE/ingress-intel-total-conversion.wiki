@@ -31,9 +31,27 @@ Comm Data
 
 Actions with same timestamp:
  - All link/field destruction messages related to a single portal
- - Resonator destructions on virus
+ - Resonator destruction on virus
  - Link closing one or two fields 
  - Capture and first deployed resonator
  - First capture/link/field with corresponding action
 
-**Note**: comm timestamps **differ** from map entitie timestamps
+**Note**: comm timestamps **differ** from map entity timestamps
+
+Tiles
+=====
+
+__TODO__  : ~square tiles // s2 cells and data redundancy
+
+ Link length | Zoom/tile levels | S2 cell
+ -|-|-
+ < 300 | ≥13 | 13 (but 14 for zoom 15)
+ < 800 | ≥12 | 13
+ < 2,500 | ≥11 | 11
+ < 5,000 | ≥9 | 10
+ < 10,000 | ≥8 | 9
+ < 60,000 | ≥7 | 7
+ < 200,000 | ≥5 | 5
+ ≥ 200,000 | ≥3 | 4
+
+Meaning that for a link of length 8,000m, any tile of level ≥ 8 that intersects one of the 9-level S2 cells containing this link holds into its data this link.
