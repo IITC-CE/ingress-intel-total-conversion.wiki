@@ -41,6 +41,8 @@ Actions with same timestamp:
 Tiles
 =====
 
+Portals are in tiles of level 15 only.
+
 __TODO__  : ~square tiles // s2 cells and data redundancy
 
  Link length | Zoom/tile levels | S2 cell
@@ -55,3 +57,5 @@ __TODO__  : ~square tiles // s2 cells and data redundancy
  ≥ 200,000 | ≥3 | 4
 
 Meaning that for a link of length 8,000m, any tile of level ≥ 8 that intersects one of the 9-level S2 cells containing this link holds into its data this link.
+
+A field is served if one of its link is long enough. The tiles holding it depends on this max length and the matching level S2 cells containing the fields (not only the links) following the same rule as links.
