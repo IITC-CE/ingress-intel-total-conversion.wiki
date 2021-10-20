@@ -43,7 +43,9 @@ Tiles
 
 Portals are in tiles of level 15 only.
 
-__TODO__  : ~square tiles // s2 cells and data redundancy
+Links/fields are related to S2 Cells. 
+While the Intel does not serve S2 tiles, a link can be seen as _stored_ in the S2 cells (of level depending of its length) that it intersects  (for instance, a 3km link is stored in s2 cells of level 10).
+Then a (square) intel tile contains all the links (with respect to the zoom) _stored_ into the s2 cells it intersects.
 
  Link length | Zoom/tile levels | S2 cell
  -|-|-
