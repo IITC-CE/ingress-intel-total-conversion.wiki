@@ -49,7 +49,7 @@ Then a (square) intel tile contains all the links (with respect to the zoom) _st
 
  Link length | Zoom/tile levels | S2 cell
  -|-|-
- < 300 | ≥13 | 13 (but 14 for zoom 15)
+ < 300 | ≥13 | 14
  < 800 | ≥12 | 13
  < 2,500 | ≥11 | 11
  < 5,000 | ≥9 | 10
