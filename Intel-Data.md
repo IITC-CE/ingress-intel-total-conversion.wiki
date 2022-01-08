@@ -13,14 +13,13 @@ Map Data
 **Link**: match last update: creation time or last created field
 
 **Portal**: match last update: 
- - ✅ link from/to
+ - ✅ link from/to create/destroy
  - ✅ resonator/mod deploy/upgrade
  - ✅ recharge/damage/decay
  - ✅ title/location/picture change
  - ✅ drone departure/arrival
  - ∼ picture vote (depends)
  - ❌ field (opposite portal)
- - ❌ drone (opposite portal)
  - ❌ history visited
  - ❓ history scout
  - ❓ description
