@@ -5,7 +5,8 @@ Contributing to IITC-CE
  2. [Reporting Bugs](#reporting-bugs)
  3. [Contributing Code](#contributing-code)
  4. [Code of Conduct](#code-of-conduct)
- 5. [Thank You](#thank-you)
+ 5. [Configuring CI/CD in forks](#configuring-cicd-in-forks)
+ 6. [Thank You](#thank-you)
 
 Getting Involved
 ----------------
@@ -39,6 +40,21 @@ we want to create a welcoming and friendly environment.
 Harassment of participants or other unethical and unprofessional behavior will not be tolerated in our spaces.
 The [Contributor Covenant](https://www.contributor-covenant.org/version/1/4/code-of-conduct)
 applies to all projects under the IITC-CE organization.
+
+Configuring CI/CD in forks
+--------------------------
+
+IITC uses GitHub Actions to build and deploy.
+By default, you already have the ability to get IITC and IITC Mobile builds in your PRs (if you create a PR with a target as your fork or original repository) and publishing artifacts in your GitHub releases.
+
+You can also set up publishing beta and release builds if you wish.
+To do this, first replace the [encrypted keystore](https://developer.android.com/studio/publish/app-signing#generate-key) at _mobile/keystore/android.jks_ with your own. Then open _your repository fork » Settings » Secrets » Actions_ and specify the following values:
+
+* `KEYSTORE_PASS` - secure password for your keystore.
+* `ALIAS_NAME` - identifying name for your key.
+* `ALIAS_PASS` - secure password for your key.
+* `WEBSITE_REPO` - full name of repository with your website (as _your_name/repository_name_)
+* `API_TOKEN_GITHUB` - used if you specified the website repository name. You can retrieve the `API_TOKEN_GITHUB` [here](https://github.com/settings/tokens) (set the `repo` permissions).
 
 
 Thank You
