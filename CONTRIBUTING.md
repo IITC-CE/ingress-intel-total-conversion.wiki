@@ -55,6 +55,8 @@ To do this, first replace the [encrypted keystore](https://developer.android.com
 * `ALIAS_PASS` - secure password for your key.
 * `WEBSITE_REPO` - full name of repository with your website (as _your_name/repository_name_)
 * `API_TOKEN_GITHUB` - used if you specified the website repository name. You can retrieve the `API_TOKEN_GITHUB` [here](https://github.com/settings/tokens) (set the `repo` permissions).
+* `TG_BOT_TOKEN` - specify a Telegram bot token to send IITC Mobile (release and beta) builds to Telegram
+* `TG_CHAT_ID` - used if you specified TG_BOT_TOKEN. Unique identifier for target chat. How to get unique identifier from telegram api: `curl https://api.telegram.org/bot<token>/getUpdates`
 
 
 Thank You
