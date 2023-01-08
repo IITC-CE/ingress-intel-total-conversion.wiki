@@ -92,6 +92,7 @@
   * [[Keys]]
   * [[Uniques|Plugins-Uniques]]
   * [[Privacy view on Intel]]
+  * [[Machina Tools]]
   </details>
 
 * [[Plugins loading order]]
