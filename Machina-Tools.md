@@ -1,6 +1,6 @@
 # Machina Tools
 
-is an experimental plugin, based on the investigation done in the **[XF] Machina Research Group** (https://t.me/MachinaResearchGroup), the **"Machina Knowledge"**-Document and @perringaiden 's **"Machina Tools"**.
+is an experimental plugin, based on the investigation done in the **[XF] Machina Research Group** (https://t.me/MachinaResearchGroup), the [**"Machina-Knowledge"**-Document](https://docs.google.com/document/d/1CwYYJILpVERvdhraA5sUTl_FH38GPk5a2PsAXII2SMs/edit?usp=sharing) and @perringaiden 's **"Machina Tools"**.
 
 Please note, that Machina Tools are experimental. There is no portaldata recorded nor available after a reload of IITC.
 
