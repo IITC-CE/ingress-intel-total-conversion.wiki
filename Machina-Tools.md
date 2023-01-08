@@ -1,6 +1,8 @@
 # Machina Tools
 
-is an experimental plugin, based on the investigation done in the **[XF] Machina Research Group** (https://t.me/MachinaResearchGroup), the **"Machina Knowledge"**-Document and @perringaiden 's "Machina Tools".
+is an experimental plugin, based on the investigation done in the **[XF] Machina Research Group** (https://t.me/MachinaResearchGroup), the **"Machina Knowledge"**-Document and @perringaiden 's **"Machina Tools"**.
+
+Please note, that Machina Tools are experimental. There is no portaldata recorded nor available after a reload of IITC.
 
 ## The plugin has three main usages:
 ### 1) Portal and cluster details (info)
