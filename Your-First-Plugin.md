@@ -9,7 +9,7 @@ Most plugins follow this plan:
 1. Create a wrapper function
 2. Add some extra variables to make the plugin known to IITC. Create some globals if they are not set yet.
 3. Put actual plugin code inside the wrapper function, with a setup function inside
-4. Append the setup function to the :data:`window.bootPlugins` list
+4. Append the setup function to the `window.bootPlugins` list
 5. Stringify the wrapper function and inject it into the page context as an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/>)
 
 With first-party plugins, enforcement of this plan is done by using special build-time syntax (yes, IITC is using a custom build/macro system).
@@ -26,8 +26,7 @@ Here is a simple "Hello, World" plugin that illustrates how IITC plugins work:
   // @version 0.0.1
   // @namespace https://tempuri.org/iitc/hello
   // @description Hello, World plugin for IITC
-  // @include https://intel.ingress.com/intel*
-  // @match https://intel.ingress.com/intel*
+  // @match https://intel.ingress.com/*
   // @grant none
   // ==/UserScript==
 
@@ -86,6 +85,7 @@ Here is a simple "Hello, World" plugin that illustrates how IITC plugins work:
   (document.body || document.head || document.documentElement).appendChild(script);
 ```
 
+You can save this code to the `hello-iitc.user.js` file.
 If all goes well, after you install the userscript and refresh intel, you should see the following:
 
 ![alertdemo](https://github.com/IITC-CE/ingress-intel-total-conversion/assets/1785196/e0f9d18f-5678-4c15-a34b-701b7530c840)
@@ -106,14 +106,13 @@ IITC plugins are themselves user scripts, which means they have to follow usersc
   // @version 0.0.1
   // @namespace https://tempuri.org/iitc/hello
   // @description Hello, World plugin for IITC
-  // @include https://intel.ingress.com/intel*
-  // @match https://intel.ingress.com/intel*
+  // @match https://intel.ingress.com/*
   // @grant none
   // ==/UserScript==
 ```
 
-All user scripts that GreaseMonkey (for Firefox) and Tampermonkey (for Chrome) recognise should have this header. This allows them to extract metadata about the script, such as which sites it should run on, and the name and description of the script to be displayed on the script list. It's important to note the `@grant none` line; otherwise, Tampermonkey will complain about the script not specifying any grants. `@grant` can be used to gain access to some special userscript APIs - see [@grant on GreaseSpot](http://wiki.greasespot.net/@grant>).
-This header is also parsed by the relevant platform's monkey and provided to your script as `GM_info`. For more info about the metadata block in general, see [Metadata Block on GreaseSpot](http://wiki.greasespot.net/Metadata_Block>).
+All user scripts for user scripts managers (IITC Button, Tampermonkey, GreaseMonkey, etc) should have this header. This allows them to extract metadata about the script, such as which sites it should run on, and the name and description of the script to be displayed on the script list. It's important to note the `@grant none` line; otherwise, Tampermonkey will complain about the script not specifying any grants. `@grant` can be used to gain access to some special userscript APIs - see [@grant on GreaseSpot](https://wiki.greasespot.net/@grant).
+This header is also parsed by the relevant platform's monkey and provided to your script as `GM_info`. For more info about the metadata block in general, see [Metadata Block on GreaseSpot](https://wiki.greasespot.net/Metadata_Block).
 
 ## The wrapper function
 
@@ -121,7 +120,7 @@ This header is also parsed by the relevant platform's monkey and provided to you
   function wrapper(plugin_info) { /* ... */ }
 ```
 
-Userscripts execute in a separate context from the page - ie. the global object is not the same as `window`, however both `window` and `document` are accessible. The wrapper function exists to contain a script that will be injected into the page. This necessarily means the function will *not* [close](http://javascriptissexy.com/understand-javascript-closures-with-ease/>) over any variables defined outside of it, as it will be stringified and added to the page's DOM as an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/>).
+Userscripts execute in a separate context from the page - ie. the global object is not the same as `window`, however both `window` and `document` are accessible. The wrapper function exists to contain a script that will be injected into the page. This necessarily means the function will *not* [close](http://javascriptissexy.com/understand-javascript-closures-with-ease/) over any variables defined outside of it, as it will be stringified and added to the page's DOM as an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/).
 
 Also note the `plugin_info` parameter - will be needed later.
 
@@ -203,7 +202,7 @@ Meanwhile, back in userscript land...
   }
 ```
 
-[GM_info](http://wiki.greasespot.net/GM_info>) contains information about the userscript itself parsed from the header. You can possibly just do `info = GM_info`, however that will also pass in a bunch of other things to IITC.
+[GM_info](https://wiki.greasespot.net/GM_info) contains information about the userscript itself parsed from the header. You can possibly just do `info = GM_info`, however that will also pass in a bunch of other things to IITC.
 
 ## Injecting the script
 
