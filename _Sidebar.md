@@ -5,6 +5,7 @@
 * [[CONTRIBUTING]]
 * [[Dependencies handling]]
 * [[Environment Variables]]
+* [[Your First Plugin]]
 * [[HACKING]]
 * [[IITC Guides & Tutorials]]
 * [[IITC Mobile (Android app)]]
