@@ -1,5 +1,6 @@
 Calculate how to link the portals to create the largest tidy set of nested fields. 
-
+### Author
+Fly33
 ### Screenshot
 ![Ingress-Intel-Map](https://github.com/IITC-CE/ingress-intel-total-conversion/assets/16416532/2f113037-2321-407f-9007-6984ded9d2b8)
 
