@@ -7,6 +7,8 @@ A companion to the [[Cross Links]] plugin. Highlights any links that match exist
 ![image](https://iitc.app/extras/plugin-icons/done-links.png)
 ## Installation
 [Release](https://iitc.app/build/release/plugins/done-links.user.js) | [Beta](https://iitc.app/build/beta/plugins/done-links.user.js)
+### Prerequisites
+[[Draw Tools]]
 ## Activation
 Enable the plugin in the layer menu.
 ## Options
