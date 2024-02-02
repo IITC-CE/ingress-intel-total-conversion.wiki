@@ -17,11 +17,11 @@ Zoom slider | fragger | Show a zoom slider on the map instead of the zoom button
 <b>Draw</b> Allow drawing things onto the current map so you may plan your next move
 Plugin | Author | Purpose
 -------|-------------------|------------
-Cross links | mcben | Checks for existing links that cross planned links. Requires draw-tools plugin.
-Done links | jonatkins | A companion to the Cross Links plugin. Highlights any links that match existing draw-tools line/polygon edges
-Fly Links | Fly33 | Calculate how to link the portals to create the largest tidy set of nested fields. Enable from the layer chooser.
-Draw tools | breunigs | Allow drawing things onto the current map so you may plan your next move. Supports Multi-Project-Extension.
-Tidy Links | boombuler | Calculate how to link the portals to create a reasonably tidy set of links/fields. Enable from the layer chooser. (former `Max Links`)
+[[Cross links]] | mcben | Checks for existing links that cross planned links. Requires draw-tools plugin.
+[[Done links]] | jonatkins | A companion to the Cross Links plugin. Highlights any links that match existing draw-tools line/polygon edges
+[[Fly Links]] | Fly33 | Calculate how to link the portals to create the largest tidy set of nested fields. Enable from the layer chooser.
+[[Draw tools]] | breunigs | Allow drawing things onto the current map so you may plan your next move. Supports Multi-Project-Extension.
+[[Tidy Links]] | boombuler | Calculate how to link the portals to create a reasonably tidy set of links/fields. Enable from the layer chooser. (former `Max Links`)
 
 <b>Highlighter</b> Portal highlighters
 Plugin | Author | Purpose
