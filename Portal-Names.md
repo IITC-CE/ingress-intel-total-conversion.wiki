@@ -8,3 +8,5 @@ https://iitc.app/build/release/plugins/portal-names.user.js
 ## Beta 
 https://iitc.app/build/beta/plugins/portal-names.user.js
 
+# Homepage
+https://iitc.app
