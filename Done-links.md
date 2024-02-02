@@ -1,5 +1,6 @@
 A companion to the [[Cross Links]] plugin. Highlights any links that match existing draw-tools line/polygon edges.
-
+### Author
+jonatkins
 ### Screenshot
 ![image](https://github.com/IITC-CE/ingress-intel-total-conversion/assets/16416532/8c1288cb-7da3-476a-920e-22adf3e09b17)
 
