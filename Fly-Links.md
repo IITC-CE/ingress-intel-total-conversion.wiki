@@ -9,7 +9,7 @@ Calculate how to link the portals to create the largest tidy set of nested field
 ## Installation 
 [Release](https://iitc.app/build/release/plugins/fly-links.user.js) | [Beta](https://iitc.app/build/beta/plugins/fly-links.user.js)
 ### Prerequisites
-This plugin needs [[Draw Tools|Plugins Draw Tools]]
+This plugin needs [[Draw Tools]]
 
 ## Activation
 Draw a polygon around portals. Toggle *Fly links* and/or *Fly fields* in the layer chooser.
