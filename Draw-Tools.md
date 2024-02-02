@@ -1,9 +1,14 @@
-**Draw-Tools** are one of the most used of the official plugins. They allow a special layer to draw polylines, circles, polygons and markers at any place on the map. As such they are the basis for planing an Ingress operation.
+The **Draw-Tools** plugin is one of the most used of the official plugins. It allows a special layer to draw polylines, circles, polygons and markers at any place on the map. As such they provide a basis for planning an Ingress operation.
 
-Installation
+### Author
+breunigs
+### Screenshot
+### Icon
+![image](https://iitc.app/extras/plugin-icons/draw-tools.png)
+## Installation
+[Release](https://iitc.app/build/release/plugins/draw-tools.user.js) | [Beta](https://iitc.app/build/beta/plugins/draw-tools.user.js)
+## Activation
 
-Activation
+# Elements (and their usage)
 
-Elements (and their usage)
-
-Plugin specials
+# Plugin specials
