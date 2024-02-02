@@ -4,6 +4,8 @@ boombuler
 ### Former Name
 "Max Links"
 ### Screenshot
+![image](https://github.com/IITC-CE/ingress-intel-total-conversion/assets/16416532/6ea9e9eb-a031-44bf-899b-b1113c5481ae)
+
 ### Icon
 ![image](https://iitc.app/extras/plugin-icons/tidy-links.png)
 
