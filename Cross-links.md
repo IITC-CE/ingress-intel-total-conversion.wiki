@@ -9,7 +9,8 @@ The **Cross Links** plugin checks for existing links that cross planned links.
 
 ## Installation
 [Release](https://iitc.app/build/release/plugins/cross-links.user.js) | [Beta](https://iitc.app/build/beta/plugins/cross-links.user.js)
-
+### Prerequisites
+[[Draw Tools]]
 ## Activation
 Activate Cross Links in the Layer menu.
 
