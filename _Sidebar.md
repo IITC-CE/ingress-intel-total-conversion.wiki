@@ -26,7 +26,7 @@
   * [[Multi Projects Extension]]
 
   <b>Draw (Allow drawing things onto the current map so you may plan your next move)</b>
-  * [[Draw tools|Plugins-Draw-Tools]]
+  * [[Draw tools]]
   * [[Cross links]]
   * [[Done links]]
   * [[Fly Links]]
