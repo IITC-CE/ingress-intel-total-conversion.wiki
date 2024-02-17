@@ -22,7 +22,7 @@ The problem is that since outdated versions fail to authorize, you can't activat
 <details>
   <summary>Screenshoot</summary>
   
-![Screenshot_3](https://github.com/IITC-CE/ingress-intel-total-conversion/assets/1785196/6068994b-d512-4cb3-be0e-dc8d65eb1db2)
+![Screenshot_3](https://github.com/IITC-CE/ingress-intel-total-conversion/assets/1785196/685bd8ac-b112-40d3-b0c8-4e5a7aded35e)
 
 </details>
 
