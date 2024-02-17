@@ -33,7 +33,8 @@ Object.keys(localStorage).sort().forEach(function(key) {
     data[key] = localStorage.getItem(key); 
 }); 
 if (!window.app) window.app = android;
-app.saveFile("backupfile.txt","application/json",JSON.stringify(data));```
+app.saveFile("backupfile.txt","application/json",JSON.stringify(data));
+```
 
 You will then be presented with a save file window. Choose where to save the backup and memorize that folder.
 <details>
