@@ -45,7 +45,7 @@ You will then be presented with a save file window. Choose where to save the bac
 
 </details>
 
-5. Uninstall the outdated version of IITC Mobile and [install the current IITC Mobile from the website or F-Droid](https://iitc.app/download_desktop)
+5. Uninstall the outdated version of IITC Mobile and [install the current IITC Mobile from the website or F-Droid](https://iitc.app/download_mobile)
 
 
 6. Open the new IITC Mobile, authorize through Google and open the plugins
