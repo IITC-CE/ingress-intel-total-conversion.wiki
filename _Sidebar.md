@@ -9,6 +9,7 @@
 * [[HACKING]]
 * [[IITC Guides & Tutorials]]
 * [[IITC Mobile (Android app)]]
+* [[Guide on how to migrate data from an legacy version of IITC Mobile]]
 * [[Installation]]
 * [[Multi Projects Extension]]
 * [[Plugins]] 
