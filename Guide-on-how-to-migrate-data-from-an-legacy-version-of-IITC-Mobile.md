@@ -54,7 +54,7 @@ The problem is that since outdated versions fail to authorize, you can't activat
 
 </details>
 
-8. Paste the URL of the backup plugin from DanielOnDiordna and activate the plugin
+8. Paste the URL of the backup plugin from DanielOnDiordna `https://raw.githubusercontent.com/IITC-CE/Community-plugins/master/dist/DanielOnDiordna/backup-restore-alldata.user.js` and activate the plugin
 <details>
   <summary>Screenshoot</summary>
   
