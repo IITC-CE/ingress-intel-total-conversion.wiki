@@ -23,6 +23,7 @@ The problem is that since outdated versions fail to authorize, you can't activat
 4. In the debug console, paste this code:
 
 ```let data = {}; 
+let data = {};
 Object.keys(localStorage).sort().forEach(function(key) { 
     data[key] = localStorage.getItem(key); 
 }); 
