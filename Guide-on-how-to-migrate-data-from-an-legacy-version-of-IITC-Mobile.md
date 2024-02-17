@@ -2,7 +2,7 @@ If you have previously used IITC Mobile from iitc.me or IITC Mobile v0.32 (the l
 
 The problem is that since outdated versions fail to authorize, you can't activate the plugin to back up your data. Therefore, you need to enter the backup command in the console. Here's how to do it:
 
-1. Open the legacy IITC Mobile app and go to Settings -> Advanced Settings -> IITCm Menu Settings
+1. Open the legacy IITC Mobile app and go to Settings -> Advanced Settings -> Configure IITCm menu
 <details>
   <summary>Screenshoot</summary>
   
@@ -26,7 +26,16 @@ The problem is that since outdated versions fail to authorize, you can't activat
 
 </details>
 
-4. In the debug console, paste this code:  You will then be presented with a save file window. Choose where to save the backup and memorize that folder.
+4. In the debug console, paste this code:
+
+```let data = {}; 
+Object.keys(localStorage).sort().forEach(function(key) { 
+    data[key] = localStorage.getItem(key); 
+}); 
+if (!window.app) window.app = android;
+app.saveFile("backupfile.txt","application/json",JSON.stringify(data));```
+
+You will then be presented with a save file window. Choose where to save the backup and memorize that folder.
 <details>
   <summary>Screenshoot</summary>
   
