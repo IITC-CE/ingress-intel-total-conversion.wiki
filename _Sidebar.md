@@ -1,17 +1,11 @@
-
 * [[Home]]
-* [[Code Style]]
-* [[Contributing Code]]
-* [[CONTRIBUTING]]
-* [[Dependencies handling]]
-* [[Environment Variables]]
-* [[Your First Plugin]]
-* [[HACKING]]
-* [[IITC Guides & Tutorials]]
-* [[IITC Mobile (Android app)]]
-* [[Guide on how to migrate data from an legacy version of IITC Mobile]]
+
+---
+
+**For IITC users**
 * [[Installation]]
-* [[Multi Projects Extension]]
+* [[Guide on how to migrate data from an legacy version of IITC Mobile]]
+* [[Reporting Bugs]]
 * [[Plugins]] 
   <details><summary>(<i>click to expand </i>)</summary>
 
@@ -97,5 +91,21 @@
   * [[Machina Tools]]
   </details>
 
+---
+
+**For IITC developers**
+* [[Code Style]]
+* [[Contributing Code]]
+* [[CONTRIBUTING]]
+* [[Dependencies handling]]
+* [[Environment Variables]]
+* [[HACKING]]
+* [[IITC Mobile (Android app)]]
+
+---
+
+**For plugin developers**
+* [[Your First Plugin]]
+* [[IITC plugin migration guide]]
 * [[Plugins loading order]]
-* [[Reporting Bugs]]
+* [[Multi Projects Extension]]
