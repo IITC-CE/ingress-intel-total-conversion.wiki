@@ -1,10 +1,12 @@
-
 Please follow the these guidelines. Some are just preference, others are good practice.
-- IITC sources currently meet [ES 5.1][ES5] standard.
+
+Typically, code editors support `.editorconfig`, `.eslintrc.json`, and `.prettierrc.json` files which are located in the repository and therefore automatically format your code to match the project style code.
+
+- Use modern JS, such as the ES 2024 standard.
 
 - [eqeqeq]: use identity operators: `===` and `!==`. [Why do I want this?](http://stackoverflow.com/a/359509/1684530)
 
-- jQuery is your friend.
+- You can use jQuery, but you should favor vanilla JS whenever possible.
 
 - [indent] using two spaces.
 
