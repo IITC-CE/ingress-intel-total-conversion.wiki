@@ -94,9 +94,9 @@
 ---
 
 **For IITC developers**
+* [[Contributing to IITC‐CE]]
 * [[Code Style]]
 * [[Contributing Code]]
-* [[CONTRIBUTING]]
 * [[Dependencies handling]]
 * [[Environment Variables]]
 * [[HACKING]]
