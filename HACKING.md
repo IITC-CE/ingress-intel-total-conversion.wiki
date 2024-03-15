@@ -1,4 +1,4 @@
-See our [[Contributing Guidelines|CONTRIBUTING.md]].
+See our [[Contributing Guidelines|Contributing to IITC‐CE]].
 
 
 Quickstart
