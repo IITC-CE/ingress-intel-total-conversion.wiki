@@ -1,11 +1,13 @@
 IITC is a set of user scripts, executed in browser.
 There are several alternative options to use IITC:
-- [**IITC-Button**](https://github.com/IITC-CE/IITC-Button) - easiest way.
+- **IITC Button** - easiest way.
 
   Available for
   [Chrome](https://chrome.google.com/webstore/detail/iitc-button/febaefghpimpenpigafpolgljcfkeakn),
   [Firefox](https://addons.mozilla.org/firefox/addon/iitc-button),
   and may be some other browsers, accepting extensions from Chrome Web Store.
+
+  [Project repository](https://github.com/IITC-CE/IITC-Button).
 
 - One of the following **userscripts managers**:
   [Tampermonkey](https://www.tampermonkey.net),
@@ -18,20 +20,14 @@ There are several alternative options to use IITC:
   [Opera](https://addons.opera.com),
   and other desktop browsers supporting extensions.
 
-- [IITC-CE Mobile](https://play.google.com/store/apps/details?id=org.exarhteam.iitc_mobile) by _exarhteam_, available for **Android**.
+  After installing the userscript manager, install IITC and desired plugins from [the iitc.app website](https://iitc.app/download_desktop).
 
-  Note: it's also possible to use IITC in [Firefox Mobile](https://play.google.com/store/apps/details?id=org.mozilla.firefox) and some other browsers where extensions available, but that is not fully supported yet.
+- **IITC-CE Mobile** by _ExarhTeam_, available for [**Android**](https://iitc.app/download_mobile).
 
-- [IITC-Mobile](https://github.com/HubertZhang/IITC-Mobile) by _Yangkun Zhang_, available for **iOS**.
+  [Project repository](https://play.google.com/store/apps/details?id=org.exarhteam.iitc_mobile).
 
+- **IITC-Mobile** by _Yangkun Zhang_, available for [**iOS**](https://iitc.app/download_mobile).
 
-Installation
-------------
+  [Project repository](https://github.com/HubertZhang/IITC-Mobile).
 
-..to be written
-
-
-Update
-------
-
-..to be written
+Note: it's also possible to use IITC in [Firefox Mobile](https://play.google.com/store/apps/details?id=org.mozilla.firefox) and some other browsers where extensions available, but that is not fully supported yet.
