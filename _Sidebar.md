@@ -4,6 +4,7 @@
 
 **For IITC users**
 * [[Installation]]
+* [[Userguide]]
 * [[Guide on how to migrate data from an legacy version of IITC Mobile]]
 * [[Reporting Bugs]]
 * [[Plugins]] 
