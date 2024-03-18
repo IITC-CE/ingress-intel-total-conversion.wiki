@@ -55,3 +55,86 @@ IITC.toolbox.addButton({
 ```
 
 **Documentation:** [Toolbox API Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.toolbox.html)
+
+## Comm API
+
+**Planned for IITC-CE v0.39.0**
+
+The introduction of the IITC.comm API primarily aims at enhancing support and simplifying the codebase. The previous window.chat namespace has been divided into two segments: the chat interface and tab management remains under window.chat, while functionalities related to in-chat messages have been migrated to the IITC.comm API.
+
+To ensure backward compatibility, a proxy has been implemented that redirects calls from the deprecated window.chat functions to the new IITC.comm. Note that if a plugin overrides a deprecated window.chat function, it is automatically overridden in IITC.comm as well. This ensures that plugins work in most cases but may introduce issues due to the use of outdated code.
+
+### Changes to `window.chat` functions and variables
+
+- **Removed:**
+  - `window.chat._oldBBox`
+  - `window.chat.handlePublic`, `window.chat.handleFaction`, `window.chat.handleAlerts`
+  - `window.chat._requestPublicRunning`, `window.chat._requestFactionRunning`, `window.chat._requestAlertsRunning`
+  - `window.chat.renderMsg`
+
+- **Deprecated:**
+  - `window.chat.tabToChannel`
+  - Use `IITC.comm._channelsData.all`, `IITC.comm._channelsData.faction`, and `IITC.comm._channelsData.alerts` instead of `window.chat._public`, `window.chat._faction`, and `window.chat._alerts`
+
+- **Replacements and recommendations:**
+  - Use `IITC.comm.requestChannel` instead of `window.chat.requestPublic`, `window.chat.requestFaction`, `window.chat.requestAlerts`
+  - Use `IITC.comm.renderChannel` instead of `window.chat.renderPublic`, `window.chat.renderFaction`, `window.chat.renderAlerts`
+  - Internal methods like `window.chat.genPostData` and `window.chat.writeDataToHash` moved to `IITC.comm` and are available for backward compatibility only
+
+- **Moved functions**
+  - `window.chat.parseMsgData` - moved to `IITC.comm.parseMsgData`
+  - `window.chat.renderText` - moved to `IITC.comm.renderText`
+  - `window.chat.getChatPortalName` - moved to `IITC.comm.getChatPortalName`
+  - `window.chat.renderFactionEnt` - moved to `IITC.comm.renderFactionEnt`
+  - `window.chat.renderPlayer` - moved to `IITC.comm.renderPlayer`
+  - `window.chat.renderMarkupEntity` - moved to `IITC.comm.renderMarkupEntity`
+  - `window.chat.renderMarkup` - moved to `IITC.comm.renderMarkup`
+  - `window.chat.renderData` - moved to `IITC.comm.renderData`
+  - `window.chat.renderPortal` - moved to `IITC.comm.renderPortal`, with customizable string template
+  - `window.chat.renderTimeCell` - moved to `IITC.comm.renderTimeCell`, with customizable string template
+  - `window.chat.renderNickCell` - moved to `IITC.comm.renderNickCell`, with customizable string template
+  - `window.chat.renderMsgCell` - moved to `IITC.comm.renderMsgCell`, with customizable string template
+  - `window.chat.renderMsgRow` - moved to `IITC.comm.renderMsgRow`, with customizable string template
+  - `window.chat.renderDivider` - moved to `IITC.comm.renderDivider`, with customizable string template
+
+### `IITC.comm.requestChannel` replaces specific channel requests
+
+The `IITC.comm.requestChannel` function has been introduced to replace separate functions for each channel. For instance, instead of using `window.chat.requestPublic(getOlderMsgs, isRetry)`, use `IITC.comm.requestChannel('all', getOlderMsgs, isRetry)`.
+
+### `IITC.comm.renderChannel` replaces specific channel renders
+
+Similarly, the `IITC.comm.renderChannel` function is introduced to replace separate rendering functions. For example, instead of `window.chat.renderPublic(oldMsgsWereAdded)`, use `IITC.comm.renderChannel('all', oldMsgsWereAdded)`.
+
+#### Customizable string templates
+
+It is now possible to edit or replace the template strings used by certain functions:
+
+- `IITC.comm.renderPortal` - template string in `IITC.comm.portalTemplate`
+- `IITC.comm.renderTimeCell` - template string in `IITC.comm.timeCellTemplate`
+- `IITC.comm.renderNickCell` - template string in `IITC.comm.nickCellTemplate`
+- `IITC.comm.renderMsgCell` - template string in `IITC.comm.msgCellTemplate`
+- `IITC.comm.renderMsgRow` - template string in `IITC.comm.msgRowTemplate`
+- `IITC.comm.renderDivider` - template string in `IITC.comm.dividerTemplate`
+
+### Hooks
+
+While the old hooks (`publicChatDataAvailable`, `factionChatDataAvailable`, and `alertsChatDataAvailable`) remain, a new, more general hook, `commDataAvailable`, has been added. This hook functions similarly but also includes a `channel` key indicating the channel.
+
+For more details, see the documentation: [IITC.comm Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.comm.html)
+
+### Declarative message filter
+
+The `IITC.comm.declarativeMessageFilter` allows for message filtering within channels, such as hiding messages from players based on a pattern or displaying only selected actions (e.g., deploying portals, creating fields).
+
+**Example Usage:**
+To hide all messages except those from the Resistance team:
+```javascript
+IITC.comm.declarativeMessageFilter.addRule({
+  id: "hideExceptResistanceTeam",
+  conditions: [
+    { field: "player.team", value: "Resistance", invert: true },
+  ]
+});
+```
+
+For more details, see the documentation: [IITC.comm Declarative Message Filter](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.comm.declarativeMessageFilter.html)
