@@ -94,6 +94,14 @@
 
 ---
 
+**For plugin developers**
+* [[Your First Plugin]]
+* [[IITC plugin migration guide]]
+* [[Plugins loading order]]
+* [[Multi Projects Extension]]
+
+---
+
 **For IITC developers**
 * [[Contributing to IITC‐CE]]
 * [[Code Style]]
@@ -102,11 +110,3 @@
 * [[Environment Variables]]
 * [[HACKING]]
 * [[IITC Mobile (Android app)]]
-
----
-
-**For plugin developers**
-* [[Your First Plugin]]
-* [[IITC plugin migration guide]]
-* [[Plugins loading order]]
-* [[Multi Projects Extension]]
