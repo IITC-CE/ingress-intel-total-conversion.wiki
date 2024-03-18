@@ -101,15 +101,25 @@ To ensure backward compatibility, a proxy has been implemented that redirects ca
 
 Channel names now start with a capital letter (e.g. `All` instead of `all`). If your plugin adds new chat tabs after some tab (e.g. after `all`), it is recommended to use `data-channel` key instead of searching by name.
 
-For example, instead of `[...document.querySelectorAll('#chatcontrols a')].filter(el=>el.textContent == 'all')` use `[...document.querySelectorAll('#chatcontrols a')].filter(el=>el.dataset.channel == 'all')`.
+For example, instead of
+```javascript
+[...document.querySelectorAll('#chatcontrols a')].filter(el=>el.textContent == 'all')
+```
+use
+```javascript
+[...document.querySelectorAll('#chatcontrols a')].filter(el=>el.dataset.channel == 'all')
+```
 
 ### `IITC.comm.requestChannel` replaces specific channel requests
 
-The `IITC.comm.requestChannel` function has been introduced to replace separate functions for each channel. For instance, instead of using `window.chat.requestPublic(getOlderMsgs, isRetry)`, use `IITC.comm.requestChannel('all', getOlderMsgs, isRetry)`.
+The `IITC.comm.requestChannel` function has been introduced to replace separate functions for each channel.
+For instance, instead of using
+`window.chat.requestPublic(getOlderMsgs, isRetry)`, use `IITC.comm.requestChannel('all', getOlderMsgs, isRetry)`
 
 ### `IITC.comm.renderChannel` replaces specific channel renders
 
-Similarly, the `IITC.comm.renderChannel` function is introduced to replace separate rendering functions. For example, instead of `window.chat.renderPublic(oldMsgsWereAdded)`, use `IITC.comm.renderChannel('all', oldMsgsWereAdded)`.
+Similarly, the `IITC.comm.renderChannel` function is introduced to replace separate rendering functions.
+For example, instead of `window.chat.renderPublic(oldMsgsWereAdded)`, use `IITC.comm.renderChannel('all', oldMsgsWereAdded)`
 
 #### Customizable string templates
 
