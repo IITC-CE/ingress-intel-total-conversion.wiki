@@ -43,5 +43,6 @@ To do this, first replace the [encrypted keystore](https://developer.android.com
 
 # Thank You
 Not only does your contribution to IITC and its community earn our gratitude, but it also makes you AWESOME.
+
 Join [this approved list of awesome people](https://github.com/IITC-CE/ingress-intel-total-conversion/graphs/contributors)
 and help us push the limits of what's possible with community efforts!
