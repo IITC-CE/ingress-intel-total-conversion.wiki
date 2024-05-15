@@ -58,7 +58,7 @@ IITC.toolbox.addButton({
 
 ## Comm API
 
-**Planned for IITC-CE v0.39.0**
+**Introduced in IITC-CE v0.39.0**
 
 The introduction of the IITC.comm API primarily aims at enhancing support and simplifying the codebase. The previous window.chat namespace has been divided into two segments: the chat interface and tab management remains under window.chat, while functionalities related to in-chat messages have been migrated to the IITC.comm API.
 
