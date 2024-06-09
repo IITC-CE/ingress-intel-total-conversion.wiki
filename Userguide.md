@@ -101,7 +101,7 @@ Starting from the top, the sidebar shows this information:
 
 #### Portal details.
 - Portal name, may be abbreviated by the server if it’s too long.
-- Portal image. Can be clicked to show the full image. The tooltip shows street address and postal code for the portal. It may also show attribution data for the portal image, if available.
+- Portal image. Can be clicked to show the full image. The tooltip may show attribution data for the portal image, if available.
 - Portal level is located in the upper right corner and may overlay the image.
 
 - Portal mods are shown in right below the portal image. An empty box means that this slot is free and no mod is installed. Otherwise the name of the installed mod is displayed. The color depends on the rare-ness of the mod. Each slot has its own tooltip that shows mod specific details and who installed it.
