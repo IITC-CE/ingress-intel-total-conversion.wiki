@@ -70,10 +70,10 @@ To ensure backward compatibility, a proxy has been implemented that redirects ca
   - `window.chat._oldBBox`
   - `window.chat.handlePublic`, `window.chat.handleFaction`, `window.chat.handleAlerts`
   - `window.chat._requestPublicRunning`, `window.chat._requestFactionRunning`, `window.chat._requestAlertsRunning`
-  - `window.chat.renderMsg`
 
 - **Deprecated:**
   - `window.chat.tabToChannel`
+  - Use `IITC.comm.renderMsgRow` instead of `window.chat.renderMsg`
   - Use `IITC.comm._channelsData.all`, `IITC.comm._channelsData.faction`, and `IITC.comm._channelsData.alerts` instead of `window.chat._public`, `window.chat._faction`, and `window.chat._alerts`
 
 - **Replacements and recommendations:**
