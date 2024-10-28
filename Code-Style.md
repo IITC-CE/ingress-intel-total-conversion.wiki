@@ -1,14 +1,14 @@
 Please follow the these guidelines. Some are just preference, others are good practice.
 
-Typically, code editors support `.editorconfig`, `.eslintrc.json`, and `.prettierrc.json` files which are located in the repository and therefore automatically format your code to match the project style code.
+Typically, code editors support `.editorconfig`, `eslint.config.js`, and `.prettierrc.json` files which are located in the repository and therefore automatically format your code to match the project style code.
 
-- Use modern JS, such as the ES 2024 standard.
+- Use modern JS (ECMAScript 2024 standard).
 
 - [eqeqeq]: use identity operators: `===` and `!==`. [Why do I want this?](http://stackoverflow.com/a/359509/1684530)
 
 - You can use jQuery, but you should favor vanilla JS whenever possible.
 
-- [indent] using two spaces.
+- Indentation: 2 spaces.
 
 - enforce [semi]colon.
 
@@ -26,7 +26,7 @@ Typically, code editors support `.editorconfig`, `.eslintrc.json`, and `.prettie
 
   Example: `$('body').append('<div id="soup">Soup!</div>');`
 
-- there is no length limit on lines, but try to keep them short where suitable.
+- Line length: Soft limit of 160 characters (set in .prettierrc.json with "printWidth": 160), but try to keep them shorter where suitable.
 
 - [no-trailing-spaces]: ensure you remove *all* trailing whitespace before submitting your patch.
 
