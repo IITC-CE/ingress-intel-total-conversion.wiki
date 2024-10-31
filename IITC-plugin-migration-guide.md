@@ -154,3 +154,48 @@ IITC.comm.declarativeMessageFilter.addRule({
 ```
 
 For more details, see the documentation: [IITC.comm Declarative Message Filter](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.comm.declarativeMessageFilter.html)
+
+## Utils API
+
+**Planned to be implemented in IITC-CE v0.40.0**
+
+The `IITC.utils` API, introduced in IITC-CE v0.40.0, centralizes utility functions to improve code organization and simplify API interactions. Previously located in the `window.` namespace, these helper functions now reside in `IITC.utils`, with some functions renamed for clarity.
+
+For legacy support, IITC intercepts old `window.` function calls, redirecting them to the new `IITC.utils` equivalents. This helps maintain plugin compatibility; however, updating code to use the new references is recommended for clarity and future support.
+
+### Changes to `window.` Functions and Variables
+
+- **Moved to `IITC.utils` without renaming:**
+
+  - `window.getURLParam` - moved to `IITC.utils.getURLParam`
+  - `window.zeroPad` - moved to `IITC.utils.zeroPad`
+  - `window.unixTimeToString` - moved to `IITC.utils.unixTimeToString`
+  - `window.unixTimeToDateTimeString` - moved to `IITC.utils.unixTimeToDateTimeString`
+  - `window.unixTimeToHHmm` - moved to `IITC.utils.unixTimeToHHmm`
+  - `window.formatInterval` - moved to `IITC.utils.formatInterval`
+  - `window.formatDistance` - moved to `IITC.utils.formatDistance`
+  - `window.rangeLinkClick` - moved to `IITC.utils.rangeLinkClick`
+  - `window.showPortalPosLinks` - moved to `IITC.utils.showPortalPosLinks`
+  - `window.isTouchDevice` - moved to `IITC.utils.isTouchDevice`
+  - `window.scrollBottom` - moved to `IITC.utils.scrollBottom`
+  - `window.zoomToAndShowPortal` - moved to `IITC.utils.zoomToAndShowPortal`
+  - `window.selectPortalByLatLng` - moved to `IITC.utils.selectPortalByLatLng`
+  - `window.escapeJavascriptString` - moved to `IITC.utils.escapeJavascriptString`
+  - `window.escapeHtmlSpecialChars` - moved to `IITC.utils.escapeHtmlSpecialChars`
+  - `window.prettyEnergy` - moved to `IITC.utils.prettyEnergy`
+  - `window.uniqueArray` - moved to `IITC.utils.uniqueArray`
+  - `window.genFourColumnTable` - moved to `IITC.utils.genFourColumnTable`
+  - `window.convertTextToTableMagic` - moved to `IITC.utils.convertTextToTableMagic`
+  - `window.clamp` - moved to `IITC.utils.clamp`
+  - `window.clampLatLng` - moved to `IITC.utils.clampLatLng`
+  - `window.clampLatLngBounds` - moved to `IITC.utils.clampLatLngBounds`
+  - `window.makePrimeLink` - moved to `IITC.utils.makePrimeLink`
+  - `window.makePermalink` - moved to `IITC.utils.makePermalink`
+
+- **Moved to `IITC.utils` with renaming:**
+
+  - `window.readCookie` - renamed and moved to `IITC.utils.getCookie`
+  - `window.writeCookie` - renamed and moved to `IITC.utils.setCookie`
+  - `window.eraseCookie` - renamed and moved to `IITC.utils.deleteCookie`
+  - `window.digits` - renamed and moved to `IITC.utils.formatNumber`
+  - `window.pnpoly` - renamed and moved to `IITC.utils.isPointInPolygon`
