@@ -174,12 +174,8 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.unixTimeToHHmm` - moved to `IITC.utils.unixTimeToHHmm`
   - `window.formatInterval` - moved to `IITC.utils.formatInterval`
   - `window.formatDistance` - moved to `IITC.utils.formatDistance`
-  - `window.rangeLinkClick` - moved to `IITC.utils.rangeLinkClick`
-  - `window.showPortalPosLinks` - moved to `IITC.utils.showPortalPosLinks`
   - `window.isTouchDevice` - moved to `IITC.utils.isTouchDevice`
   - `window.scrollBottom` - moved to `IITC.utils.scrollBottom`
-  - `window.zoomToAndShowPortal` - moved to `IITC.utils.zoomToAndShowPortal`
-  - `window.selectPortalByLatLng` - moved to `IITC.utils.selectPortalByLatLng`
   - `window.escapeJavascriptString` - moved to `IITC.utils.escapeJavascriptString`
   - `window.escapeHtmlSpecialChars` - moved to `IITC.utils.escapeHtmlSpecialChars`
   - `window.prettyEnergy` - moved to `IITC.utils.prettyEnergy`
@@ -189,8 +185,6 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.clamp` - moved to `IITC.utils.clamp`
   - `window.clampLatLng` - moved to `IITC.utils.clampLatLng`
   - `window.clampLatLngBounds` - moved to `IITC.utils.clampLatLngBounds`
-  - `window.makePrimeLink` - moved to `IITC.utils.makePrimeLink`
-  - `window.makePermalink` - moved to `IITC.utils.makePermalink`
 
 - **Moved to `IITC.utils` with renaming:**
 
