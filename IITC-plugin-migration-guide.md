@@ -176,12 +176,9 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.formatDistance` - moved to `IITC.utils.formatDistance`
   - `window.isTouchDevice` - moved to `IITC.utils.isTouchDevice`
   - `window.scrollBottom` - moved to `IITC.utils.scrollBottom`
-  - `window.escapeJavascriptString` - moved to `IITC.utils.escapeJavascriptString`
-  - `window.escapeHtmlSpecialChars` - moved to `IITC.utils.escapeHtmlSpecialChars`
   - `window.prettyEnergy` - moved to `IITC.utils.prettyEnergy`
   - `window.uniqueArray` - moved to `IITC.utils.uniqueArray`
   - `window.genFourColumnTable` - moved to `IITC.utils.genFourColumnTable`
-  - `window.convertTextToTableMagic` - moved to `IITC.utils.convertTextToTableMagic`
   - `window.clamp` - moved to `IITC.utils.clamp`
   - `window.clampLatLng` - moved to `IITC.utils.clampLatLng`
   - `window.clampLatLngBounds` - moved to `IITC.utils.clampLatLngBounds`
@@ -193,3 +190,6 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.eraseCookie` - renamed and moved to `IITC.utils.deleteCookie`
   - `window.digits` - renamed and moved to `IITC.utils.formatNumber`
   - `window.pnpoly` - renamed and moved to `IITC.utils.isPointInPolygon`
+  - `window.escapeJavascriptString` - moved to `IITC.utils.escapeJS`
+  - `window.escapeHtmlSpecialChars` - moved to `IITC.utils.escapeHtml`
+  - `window.convertTextToTableMagic` - moved to `IITC.utils.textToTable`
