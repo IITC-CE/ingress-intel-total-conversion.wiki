@@ -165,6 +165,9 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
 
 ### Changes to `window.` Functions and Variables
 
+- **Deprecated:**
+  - Use `IITC.utils.getTeamId` instead of `window.getTeam`
+
 - **Moved to `IITC.utils` without renaming:**
 
   - `window.getURLParam` - moved to `IITC.utils.getURLParam`
@@ -193,6 +196,7 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.escapeJavascriptString` - moved to `IITC.utils.escapeJS`
   - `window.escapeHtmlSpecialChars` - moved to `IITC.utils.escapeHtml`
   - `window.convertTextToTableMagic` - moved to `IITC.utils.textToTable`
+  - `window.teamStringToId` - moved to `IITC.utils.getTeamId`
 
 ## Search API
 
