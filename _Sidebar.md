@@ -105,7 +105,6 @@
 **For IITC developers**
 * [[Contributing to IITC‐CE]]
 * [[Code Style]]
-* [[Contributing Code]]
 * [[Dependencies handling]]
 * [[Environment Variables]]
 * [[HACKING]]
