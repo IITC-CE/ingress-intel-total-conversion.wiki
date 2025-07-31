@@ -157,7 +157,7 @@ For more details, see the documentation: [IITC.comm Declarative Message Filter](
 
 ## Utils API
 
-**Planned to be implemented in IITC-CE v0.40.0**
+**Introduced in IITC-CE v0.40.0**
 
 The `IITC.utils` API, introduced in IITC-CE v0.40.0, centralizes utility functions to improve code organization and simplify API interactions. Previously located in the `window.` namespace, these helper functions now reside in `IITC.utils`, with some functions renamed for clarity.
 
@@ -200,7 +200,7 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
 
 ## Search API
 
-**Planned to be implemented in IITC-CE v0.40.0**
+**Introduced in IITC-CE v0.40.0**
 
 The `IITC.search` API modernizes IITC's search functionality by moving it from the `window.search` namespace to `IITC.search`. This updated API is now modular, separating logic and UI and eliminating jQuery dependencies. Key updates for plugin developers include replacing `window.search.addSearchResult` with `query.addPortalResult` and using `IITC.search` instead of `window.search` (e.g., `IITC.search.lastSearch`).
 
