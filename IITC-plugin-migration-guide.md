@@ -20,6 +20,8 @@ This guide provides step-by-step instructions on migrating existing IITC plugins
 
 # IITC API Overview
 
+
+
 ## Filters API
 
 **Introduced in IITC-CE v0.38.0**
@@ -33,6 +35,8 @@ The Filters API allows hiding intel entities based on their properties (e.g., fa
 This filter configuration hides all portals except those never scout controlled and having a scout volatile ornament.
 
 **Documentation:** [Filters API Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.filters.html)
+
+
 
 ## Toolbox API
 
@@ -55,6 +59,8 @@ IITC.toolbox.addButton({
 ```
 
 **Documentation:** [Toolbox API Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.toolbox.html)
+
+
 
 ## Comm API
 
@@ -155,6 +161,8 @@ IITC.comm.declarativeMessageFilter.addRule({
 
 For more details, see the documentation: [IITC.comm Declarative Message Filter](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.comm.declarativeMessageFilter.html)
 
+
+
 ## Utils API
 
 **Introduced in IITC-CE v0.40.0**
@@ -198,6 +206,8 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.convertTextToTableMagic` - moved to `IITC.utils.textToTable`
   - `window.teamStringToId` - moved to `IITC.utils.getTeamId`
 
+
+
 ## Search API
 
 **Introduced in IITC-CE v0.40.0**
@@ -210,3 +220,116 @@ The new API consists of:
 - `IITC.search` for core search functions,
 - `IITC.search.Query` for search query handling, and 
 - `IITC.search.QueryResultsView` for displaying results.
+
+
+
+## Statusbar API
+
+**Planned to be implemented in IITC-CE v0.40.0**
+
+The IITC Statusbar API (`IITC.statusbar`) replaces the previous scattered status-related functions (`window.renderUpdateStatus`, `window.smartphoneInfo`) with a structured, modular API that separates data handling from presentation and provides better mobile app integration.
+
+### API Structure
+
+The new API is organized into two main modules:
+
+- `IITC.statusbar.map` - Map status information (zoom levels, loading progress, requests)
+- `IITC.statusbar.portal` - Portal status information (selected portal details, loading states)
+
+#### Structured Data Format
+
+The API now provides consistently structured data:
+
+**Map Data Structure:**
+```javascript
+{
+  portalLevels: {
+    hasPortals: boolean,           // Whether portals are visible at current zoom
+    minLinkLength: number,         // Minimum link length in meters
+    formattedLength: string        // Pre-formatted length (e.g., "1.2km", "500m")
+  },
+  mapStatus: {
+    short: string,                 // Short status text (e.g., "done", "loading")
+    long: string | null,           // Detailed status description
+    progress: number,              // Progress value (0-1, or -1 for unknown)
+    progressPercent: number | null // Pre-calculated percentage (0-100)
+  },
+  requests: {
+    active: number,                // Number of active requests
+    failed: number,                // Number of failed requests
+    hasActive: boolean,            // Whether there are active requests
+    hasFailed: boolean             // Whether there are failed requests
+  }
+}
+```
+
+**Portal Data Structure:**
+```javascript
+{
+  guid: "portal-guid",
+  team: "E" | "R" | "N",
+  level: 0-8,
+  title: "Portal Name",
+  health: 0-100,
+  isLoading: boolean,
+  isNeutral: boolean,
+  resonators: [/* detailed resonator array */],
+  levelColor: "#color"
+}
+```
+
+**Resonator Data Structure:**
+```javascript
+{
+  direction: "N" | "NE" | "E" | "SE" | "S" | "SW" | "W" | "NW",
+  displayOrder: 0-7,
+  level: 1-8,
+  energy: number,
+  maxEnergy: number,
+  healthPct: 0-100,
+  levelColor: "#color"
+}
+```
+
+### Mobile App Integration
+
+The Statusbar API provides enhanced mobile app integration through dedicated callback functions:
+
+#### IITC Statusbar Map Status API
+
+```javascript
+window.app.setMapStatus(portalLevels, mapStatus, requests);
+```
+
+**Parameters:**
+- `portalLevels` - Object containing portal visibility and link length information
+- `mapStatus` - Object with loading status and progress information  
+- `requests` - Object with active and failed request counts
+
+#### IITC Statusbar Progress API
+
+```javascript
+window.app.setProgress(progress);
+```
+
+**Parameters:**
+- `progress` - Number (0-1) indicating map loading progress, or -1 for unknown
+
+#### IITC Statusbar Portal Status API
+
+```javascript
+window.app.setPortalStatus(
+  guid,           // Portal GUID
+  team,           // Portal team ("E", "R", "N")
+  level,          // Portal level (0-8)
+  title,          // Portal title
+  health,         // Portal health percentage (0-100)
+  resonators,     // Resonator array with detailed information
+  levelColor,     // Portal level color hex code
+  isLoading       // Boolean indicating if portal details are still loading
+);
+```
+
+The `isLoading` parameter allows mobile apps to display appropriate loading indicators while portal details are being fetched.
+
+For more details, see the documentation: [IITC.statusbar Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.statusbar.html)
