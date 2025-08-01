@@ -273,16 +273,17 @@ The API now provides consistently structured data:
   health: 0-100,
   isLoading: boolean,
   isNeutral: boolean,
-  resonators: [/* detailed resonator array */],
+  resonators: null | Array<object>, // null for neutral portals
   levelColor: "#color"
 }
 ```
 
 **Resonator Data Structure:**
 ```javascript
+// Note: resonators array contains null values for empty slots
+// Array index corresponds to compass direction (North=0, NE=1, E=2, ...)
 {
   direction: "N" | "NE" | "E" | "SE" | "S" | "SW" | "W" | "NW",
-  displayOrder: 0-7,
   level: 1-8,
   energy: number,
   maxEnergy: number,
@@ -324,7 +325,7 @@ window.app.setPortalStatus(
   level,          // Portal level (0-8)
   title,          // Portal title
   health,         // Portal health percentage (0-100)
-  resonators,     // Resonator array with detailed information
+  resonators,     // Resonator array with detailed information (null for neutral portals)
   levelColor,     // Portal level color hex code
   isLoading       // Boolean indicating if portal details are still loading
 );
