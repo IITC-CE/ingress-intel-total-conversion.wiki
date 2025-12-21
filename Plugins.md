@@ -57,7 +57,7 @@ Zaprange | ZasoGD | Shows the maximum range of attack by the portals.
 Portal Level Numbers | rongou | Show portal level numbers on map.
 Player activity tracker | breunigs | Draw trails for the path a user took onto the map based on status messages in COMMs. Uses up to three hours of data. Does not request chat data on its own, even if that would be useful.
 Overlay KML / GPX / GeoJSON | danielatkins | Allow users to overlay their own KML / GPX / GeoJSON files on top of IITC.
-Portal Names | ZasoGD | Show portal names on the map.
+[[Portal Names]] | ZasoGD | Show portal names on the map.
 Ingress scoring regions | jonatkins | Show the regional scoring cells grid on the map
 Keys on map | xelio | Show the manually entered key counts from the 'keys' plugin on the map.
 
