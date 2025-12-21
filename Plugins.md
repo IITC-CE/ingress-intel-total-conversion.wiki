@@ -28,7 +28,7 @@ Plugin | Author | Purpose
 -------|-------------------|------------
 Highlight portals by level color | vita10gy | Use the portal fill color to denote the portal level by using the game level colors.
 Highlight portals by my level | vita10gy | Use the portal fill color to denote if the portal is either at and above, or at and below your level.
-Hide portal ownership | vita10gy | Show all portals as neutral, as if uncaptured. Great for creating plans.
+[[Hide portal ownership]] | vita10gy | Show all portals as neutral, as if uncaptured. Great for creating plans.
 Highlight portals with ornaments | jonatkins | Use the portal fill color to denote portals with additional 'ornament' markers. e.g. Anomaly portals
 Highlight inactive portals | jonatkins | Use the portal fill color to denote if the portal is unclaimed with no recent activity. Shades of red from one week to one month, then tinted to purple for longer. May also highlight captured portals that are stuck and fail to decay every 24 hours.
 Highlight portals that need recharging | vita10gy | Use the portal fill color to denote if the portal needs recharging and how much. Yellow: above 85%. Orange: above 50%. Red: above 15%. Magenta: below 15%.
