@@ -1,4 +1,4 @@
-This page is explaining the functionality of the "official" plugins available. To check if more details are available please click the portal name.
+This page is explaining the functionality of the "official" plugins available. To check if more details are available please click the plugin name.
 
 <b>Cache</b> Data caching to prevent reloading
 Plugin | Author | Purpose
