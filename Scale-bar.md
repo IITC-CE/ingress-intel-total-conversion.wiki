@@ -2,7 +2,7 @@ Show scale bar on the map.
 ### Author
 breunigs
 ### Icon
-![Icon](https://iitc.app/extras/plugin-icons/zoom-slider.svg)
+![Icon](https://iitc.app/extras/plugin-icons/scale-bar.svg)
 ## Installation
 [Release](https://iitc.app/build/release/plugins/scale-bar.user.js) | [Beta](https://iitc.app/build/beta/plugins/scale-bar.user.js)
 ### Prerequisites
