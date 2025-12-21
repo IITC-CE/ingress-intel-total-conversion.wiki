@@ -3,24 +3,24 @@ This page is explaining the functionality of the "official" plugins available. T
 <b>Cache</b> Data caching to prevent reloading
 Plugin | Author | Purpose
 -------|-------------------|------------
-Cache viewed portals on map | jonatkins | Cache the details of recently viewed portals and use this to populate the map when possible
+[[Cache viewed portals on map]] | jonatkins | Cache the details of recently viewed portals and use this to populate the map when possible
 
 <b>Controls</b> Map controls/widgets
 Plugin | Author | Purpose
 -------|-------------------|------------
-Pan control  | fragger | Show a panning control on the map.
-Scale bar | breunigs | Show scale bar on the map.
-Bookmarks for maps and portals | ZasoGD  | Save your favorite Maps and Portals and move the intel map with a click. Works with sync. Supports Multi-Project-Extension
-Mini map | johnd0e | Show a mini map on the corner of the map.
-Zoom slider | fragger | Show a zoom slider on the map instead of the zoom buttons.
+[[Pan control]]  | fragger | Show a panning control on the map.
+[[Scale bar]] | breunigs | Show scale bar on the map.
+[[Bookmarks for maps and portals]] | ZasoGD  | Save your favorite Maps and Portals and move the intel map with a click. Works with sync. Supports Multi-Project-Extension
+[[Mini map]] | johnd0e | Show a mini map on the corner of the map.
+[[Zoom slider]] | fragger | Show a zoom slider on the map instead of the zoom buttons.
 
 <b>Draw</b> Allow drawing things onto the current map so you may plan your next move
 Plugin | Author | Purpose
 -------|-------------------|------------
+[[Draw tools]] | breunigs | Allow drawing things onto the current map so you may plan your next move. Supports Multi-Project-Extension.
 [[Cross links]] | mcben | Checks for existing links that cross planned links. Requires draw-tools plugin.
 [[Done links]] | jonatkins | A companion to the Cross Links plugin. Highlights any links that match existing draw-tools line/polygon edges
 [[Fly Links]] | Fly33 | Calculate how to link the portals to create the largest tidy set of nested fields. Enable from the layer chooser.
-[[Draw tools]] | breunigs | Allow drawing things onto the current map so you may plan your next move. Supports Multi-Project-Extension.
 [[Tidy Links]] | boombuler | Calculate how to link the portals to create a reasonably tidy set of links/fields. Enable from the layer chooser. (former `Max Links`)
 
 <b>Highlighter</b> Portal highlighters
