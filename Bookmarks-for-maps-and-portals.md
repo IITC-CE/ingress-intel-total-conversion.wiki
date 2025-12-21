@@ -3,7 +3,7 @@ Save your favorite Maps and Portals and move the intel map with a click. Works w
 ZasoGD
 
 ### Icon
-![image](https://iitc.app/extras/plugin-icons/bookmarks.png)
+![image](https://iitc.app/extras/plugin-icons/bookmarks.svg)
 ## Installation
 [Release](https://iitc.app/build/release/plugins/bookmarks.user.js) | [Beta](https://iitc.app/build/beta/plugins/bookmarks.user.js)
 ### Prerequisites
