@@ -2,6 +2,8 @@
 
 IITC has a plugin API that can be used by other userscripts to register as plugins. It also imports [jQuery UI](https://jqueryui.com/) to serve as a widget toolkit, however the widgets are styled to match IITC's look.
 
+Also read about [how to add a plugin to the community plugin list](https://github.com/IITC-CE/Community-plugins/blob/master/CONTRIBUTING.md).
+
 # Plugin lifecycle
 
 Most plugins follow this plan:
@@ -134,7 +136,7 @@ IITC plugins are themselves user scripts, which means they have to follow usersc
   // @id hello-iitc
   // @name IITC Plugin: Hello World
   // @category Misc
-  // @version 0.0.1
+  // @version 0.1.0
   // @namespace https://tempuri.org/iitc/hello
   // @description Hello, World plugin for IITC
   // @match https://intel.ingress.com/*
