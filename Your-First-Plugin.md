@@ -44,7 +44,7 @@ function wrapper(plugin_info) {
   plugin_info.buildName = 'hello';
 
   // Datetime-derived version of the plugin
-  plugin_info.dateTimeVersion = '20150829103500';
+  plugin_info.dateTimeVersion = '2015-08-29-103500';
 
   // ID/name of the plugin
   plugin_info.pluginId = 'hello';
