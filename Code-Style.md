@@ -32,6 +32,35 @@ Typically, code editors support `.editorconfig`, `eslint.config.js`, and `.prett
 
   If you editor doesn’t detect those for you, try `grep -nE "[[:space:]]+$" «filename»`
 
+## Editor setup
+
+To enable linting and auto-formatting, first install the project dependencies:
+
+```bash
+npm install
+```
+
+### Zed
+
+Create `.zed/settings.json` in the project root with the following content:
+
+```json
+{
+  "languages": {
+    "JavaScript": {
+      "formatter": {
+        "code_actions": {
+          "source.fixAll.eslint": true
+        }
+      }
+    }
+  }
+}
+```
+
+This configures Zed to format JavaScript files using ESLint (which respects `// eslint-disable` comments), matching the behavior of CI checks.
+
+
 [indent]: https://eslint.org/docs/rules/indent
 [quotes]: https://eslint.org/docs/rules/quotes#single
 [semi]: https://eslint.org/docs/rules/semi
