@@ -5,7 +5,7 @@ However, they're not the only way to get involved with IITC development.
 You can help the project tremendously by discovering and [reporting bugs](#reporting-bugs);
 helping others on [Reddit](https://www.reddit.com/r/IITC/),
 Telegram [IITC Group](https://t.me/+1xncfR_TV3BjZTIy) chat,
-and [GitHub issues](https://github.com/Leaflet/Leaflet/issues);
+and [GitHub issues](https://github.com/IITC-CE/ingress-intel-total-conversion/issues);
 and spreading the word about IITC-CE among your teammates and friends.
 
 # Reporting Bugs
