@@ -225,7 +225,7 @@ The new API consists of:
 
 ## Statusbar API
 
-**Planned to be implemented in IITC-CE v0.40.0**
+**Introduced in IITC-CE v0.40.0**
 
 The IITC Statusbar API (`IITC.statusbar`) replaces the previous scattered status-related functions (`window.renderUpdateStatus`, `window.smartphoneInfo`) with a structured, modular API that separates data handling from presentation and provides better mobile app integration.
 
@@ -334,3 +334,113 @@ window.app.setPortalStatus(
 The `isLoading` parameter allows mobile apps to display appropriate loading indicators while portal details are being fetched.
 
 For more details, see the documentation: [IITC.statusbar Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.statusbar.html)
+
+
+
+## Portal API
+
+**Planned to be implemented in IITC-CE v0.43.0**
+
+The `IITC.portal` API replaces the scattered `window.getPortal*`, `window.*Portal*`, `window.portalDetail`, `window.*Highlighter*` and `window.*Marker*` globals with a structured namespace, split into `IITC.portal`, `IITC.portal.display`, `IITC.portal.display.tools`, `IITC.portal.highlighter`, `IITC.portal.marker` and `IITC.portal.details`. As with previous migrations, every old `window.*` global keeps working as a live two-way alias to its new namespace member, so existing plugins are not broken, but updating to the new names is recommended.
+
+### `IITC.portal` - core portal data helpers
+
+- **Moved to `IITC.portal` without renaming:**
+
+  - `window.getLinkAmpRangeBoost` - moved to `IITC.portal.getLinkAmpRangeBoost`
+  - `window.getAttackApGain` - moved to `IITC.portal.getAttackApGain`
+  - `window.getMaxOutgoingLinks` - moved to `IITC.portal.getMaxOutgoingLinks`
+
+- **Moved to `IITC.portal` with renaming:**
+
+  - `window.getPortalLinks` - moved to `IITC.portal.getLinks`
+  - `window.getPortalLinksCount` - moved to `IITC.portal.getLinksCount`
+  - `window.getPortalFields` - moved to `IITC.portal.getFields`
+  - `window.getPortalFieldsCount` - moved to `IITC.portal.getFieldsCount`
+  - `window.findPortalGuidByPositionE6` - moved to `IITC.portal.findGuidByPositionE6`
+  - `window.getPortalLevel` - moved to `IITC.portal.getLevel`
+  - `window.getTotalPortalEnergy` - moved to `IITC.portal.getTotalEnergy`
+  - `window.getPortalEnergy` - legacy alias, also moved to `IITC.portal.getTotalEnergy`
+  - `window.getCurrentPortalEnergy` - moved to `IITC.portal.getCurrentEnergy`
+  - `window.getPortalHealth` - moved to `IITC.portal.getHealth`
+  - `window.getPortalRange` - moved to `IITC.portal.getRange`
+  - `window.fixPortalImageUrl` - moved to `IITC.portal.fixImageUrl`
+  - `window.getPortalModsByType` - moved to `IITC.portal.getModsByType`
+  - `window.getPortalShieldMitigation` - moved to `IITC.portal.getShieldMitigation`
+  - `window.getPortalLinkDefenseBoost` - moved to `IITC.portal.getLinkDefenseBoost`
+  - `window.getPortalLinksMitigation` - moved to `IITC.portal.getLinksMitigation`
+  - `window.getPortalMitigationDetails` - moved to `IITC.portal.getMitigationDetails`
+  - `window.getPortalHackDetails` - moved to `IITC.portal.getHackDetails`
+  - `window.getPortalSummaryData` - moved to `IITC.portal.getSummaryData`
+  - `window.getPortalAttackValues` - moved to `IITC.portal.getAttackValues`
+  - `window.zoomToAndShowPortal` - moved to `IITC.portal.zoomToAndShow`
+  - `window.selectPortalByLatLng` - moved to `IITC.portal.selectByLatLng`
+  - `window.selectPortalWhenLoadedByLatLng` - moved to `IITC.portal.selectWhenLoadedByLatLng`
+  - `window.selectPortalWhenLoadedByGuid` - moved to `IITC.portal.selectWhenLoadedByGuid`
+
+### `IITC.portal.display` - sidebar rendering and portal selection
+
+- **Moved to `IITC.portal.display` without renaming:**
+
+  - `window.rangeLinkClick` - moved to `IITC.portal.display.rangeLinkClick`
+  - `window.makePrimeLink` - moved to `IITC.portal.display.makePrimeLink`
+  - `window.makePermalink` - moved to `IITC.portal.display.makePermalink`
+
+- **Moved to `IITC.portal.display` with renaming:**
+
+  - `window.resetScrollOnNewPortal` - moved to `IITC.portal.display.resetScroll`
+  - `window.renderPortalUrl` - moved to `IITC.portal.display.renderUrl`
+  - `window.renderPortalDetails` - moved to `IITC.portal.display.renderDetails`
+  - `window.renderPortalToSideBar` - moved to `IITC.portal.display.renderToSidebar`
+  - `window.getPortalMiscDetails` - moved to `IITC.portal.display.getMiscDetails`
+  - `window.setPortalIndicators` - moved to `IITC.portal.display.setIndicators`
+  - `window.selectPortal` - moved to `IITC.portal.display.select`
+
+Rendering no longer depends on jQuery; the sidebar HTML is built from plain template strings (e.g. `IITC.portal.display.randDetailsTemplate`) exposed as overridable properties on the namespace, following the same customizable-template pattern already used by `IITC.comm`.
+
+### `IITC.portal.display.tools` - portal detail text/table helpers
+
+- **Moved to `IITC.portal.display.tools` without renaming:**
+
+  - `window.getRangeText` - moved to `IITC.portal.display.tools.getRangeText`
+  - `window.getModDetails` - moved to `IITC.portal.display.tools.getModDetails`
+  - `window.getEnergyText` - moved to `IITC.portal.display.tools.getEnergyText`
+  - `window.getResonatorDetails` - moved to `IITC.portal.display.tools.getResonatorDetails`
+  - `window.renderResonatorDetails` - moved to `IITC.portal.display.tools.renderResonatorDetails`
+  - `window.getAttackApGainText` - moved to `IITC.portal.display.tools.getAttackApGainText`
+  - `window.getHackDetailsText` - moved to `IITC.portal.display.tools.getHackDetailsText`
+  - `window.getMitigationText` - moved to `IITC.portal.display.tools.getMitigationText`
+
+- **Moved to `IITC.portal.display.tools` with renaming:**
+
+  - `window.getPortalHistoryDetails` - moved to `IITC.portal.display.tools.getHistoryDetails`
+  - `window.showPortalPosLinks` - moved to `IITC.portal.display.tools.showPosLinks`
+
+### `IITC.portal.highlighter` - portal highlighter registry
+
+- **Moved to `IITC.portal.highlighter` with renaming:**
+
+  - `window.addPortalHighlighter` - moved to `IITC.portal.highlighter.add`
+  - `window.updatePortalHighlighterControl` - moved to `IITC.portal.highlighter.updateControl`
+  - `window.changePortalHighlights` - moved to `IITC.portal.highlighter.change`
+  - `window.highlightPortal` - moved to `IITC.portal.highlighter.highlight`
+  - `window.resetHighlightedPortals` - moved to `IITC.portal.highlighter.resetAll`
+
+### `IITC.portal.marker` - portal marker creation and styling
+
+- **Moved to `IITC.portal.marker` with renaming:**
+
+  - `window.portalMarkerScale` - moved to `IITC.portal.marker.scale`
+  - `window.createMarker` - moved to `IITC.portal.marker.create`
+  - `window.setMarkerStyle` - moved to `IITC.portal.marker.setStyle`
+  - `window.getMarkerStyleOptions` - moved to `IITC.portal.marker.getStyleOptions`
+
+A new `IITC.portal.marker.scaleSteps` table (separate `mobile`/`desktop` zoom -> scale breakpoints) is exposed so plugins can tweak portal marker scaling by replacing data instead of overriding the `scale()` function.
+
+### `IITC.portal.details` - portal detail cache and requests
+
+- `window.portalDetail` - moved to `IITC.portal.details` (whole namespace: `setup`, `get`, `store`, `isFresh`, `remove`, `request`)
+
+`IITC.portal.details.request(guid)` now returns a native `Promise` instead of a jQuery `Deferred`. For backward compatibility the returned promise is decorated with jQuery-style `.done()`/`.fail()`/`.always()` methods (each returns the same promise, so calls can still be chained as before), while also supporting native `await`/`.then()`. Note that callbacks now always fire on a microtask, unlike jQuery's synchronous `.resolve()`.
+
+For more details, see the documentation: [IITC.portal Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.portal.html)
