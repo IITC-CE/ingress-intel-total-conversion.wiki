@@ -444,3 +444,46 @@ A new `IITC.portal.marker.scaleSteps` table (separate `mobile`/`desktop` zoom ->
 `IITC.portal.details.request(guid)` now returns a native `Promise` instead of a jQuery `Deferred`. For backward compatibility the returned promise is decorated with jQuery-style `.done()`/`.fail()`/`.always()` methods (each returns the same promise, so calls can still be chained as before), while also supporting native `await`/`.then()`. Note that callbacks now always fire on a microtask, unlike jQuery's synchronous `.resolve()`.
 
 For more details, see the documentation: [IITC.portal Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.portal.html)
+
+
+
+## Chat API
+
+**Planned to be implemented in IITC-CE v0.43.0**
+
+The chat-panel UI framework has moved from the `window.chat` namespace to `IITC.chat`.
+
+As with previous migrations, every old `window.chat.*` member keeps working as a live two-way alias to its new `IITC.chat` counterpart, so existing plugins are not broken, but updating to the new names is recommended.
+
+### Changes to `window.chat` functions and variables
+
+- **Moved to `IITC.chat` without renaming:**
+
+  - `window.chat.addNickname` - moved to `IITC.chat.addNickname`
+  - `window.chat.nicknameClicked` - moved to `IITC.chat.nicknameClicked`
+  - `window.chat.getActive` - moved to `IITC.chat.getActive`
+  - `window.chat.getChannelDesc` - moved to `IITC.chat.getChannelDesc`
+  - `window.chat.backgroundChannelData` - moved to `IITC.chat.backgroundChannelData`
+  - `window.chat.request` - moved to `IITC.chat.request`
+  - `window.chat.needMoreMessages` - moved to `IITC.chat.needMoreMessages`
+  - `window.chat.chooseTab` - moved to `IITC.chat.chooseTab`
+  - `window.chat.toggle` - moved to `IITC.chat.toggle`
+  - `window.chat.show` - moved to `IITC.chat.show`
+  - `window.chat.chooser` - moved to `IITC.chat.chooser`
+  - `window.chat.keepScrollPosition` - moved to `IITC.chat.keepScrollPosition`
+  - `window.chat.addChannel` - moved to `IITC.chat.addChannel`
+  - `window.chat.postMsg` - moved to `IITC.chat.postMsg`
+  - `window.chat.setup` - moved to `IITC.chat.setup`
+
+### Customizable tab templates
+
+The template strings used to build chat tabs can be edited or replaced:
+
+- `IITC.chat.channelTabTemplate` - template string for a channel's tab link
+- `IITC.chat.channelContainerTemplate` - template string for a channel's message container
+
+### Per-channel UI state
+
+`IITC.chat.channelState(element)` holds the panel's internal per-channel UI flags (e.g. scroll-position bookkeeping). Values are mirrored to the element's jQuery `.data()`, so plugins relying on the old `.data()` flags keep working.
+
+For more details, see the documentation: [IITC.chat Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.chat.html)
