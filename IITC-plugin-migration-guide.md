@@ -487,3 +487,43 @@ The template strings used to build chat tabs can be edited or replaced:
 `IITC.chat.channelState(element)` holds the panel's internal per-channel UI flags (e.g. scroll-position bookkeeping). Values are mirrored to the element's jQuery `.data()`, so plugins relying on the old `.data()` flags keep working.
 
 For more details, see the documentation: [IITC.chat Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.chat.html)
+
+
+
+## Map API
+
+**Planned to be implemented in IITC-CE v0.43.0**
+
+The `IITC.map` API replaces the scattered `window.*` map globals with a structured namespace: `IITC.map`, `IITC.map.tiles`, and the classes `IITC.map.Cache`, `IITC.map.Renderer`, `IITC.map.Request` and `IITC.map.DebugTiles`. As with previous migrations, every old `window.*` global keeps working as a live two-way alias, so existing plugins are not broken, but updating to the new names is recommended.
+
+### `IITC.map` - map setup and the live data request
+
+- `window.setupMap` - moved to `IITC.map.setup`
+- `window.mapOptions` - moved to `IITC.map.options`
+- `window.mapDataRequest` - moved to `IITC.map.request`
+
+### `IITC.map.tiles` - tile parameters and coordinate math
+
+- **Moved to `IITC.map.tiles` without renaming** (e.g. `window.lngToTile` - moved to `IITC.map.tiles.lngToTile`): `lngToTile`, `latToTile`, `tileToLng`, `tileToLat`, `pointToTileId`, `getDataZoomForMapZoom`
+
+- **Moved to `IITC.map.tiles` with renaming:**
+
+  - `window.setupDataTileParams` - moved to `IITC.map.tiles.setupParams`
+  - `window.TILE_PARAMS` - moved to `IITC.map.tiles.params`
+  - `window.getMapZoomTileParameters` - moved to `IITC.map.tiles.getMapZoomParameters`
+  - `window.getDataZoomTileParameters` - moved to `IITC.map.tiles.getDataZoomParameters`
+
+### Map data classes
+
+- `window.DataCache` - moved to `IITC.map.Cache`
+- `window.Render` - moved to `IITC.map.Renderer`
+- `window.MapDataRequest` - moved to `IITC.map.Request`
+- `window.RenderDebugTiles` - moved to `IITC.map.DebugTiles`
+
+The data request's renderer instance is now `IITC.map.request.renderer` (was `mapDataRequest.render`); `.render` stays as a backward-compatible accessor.
+
+### Constants and templates
+
+Default link/field styles are exposed as `IITC.map.Renderer.LINK_STYLE` and `IITC.map.Renderer.FIELD_STYLE`, and HTML strings as overridable templates (`IITC.map.layerOffWarningTemplate`, `IITC.map.osmAttributionTemplate`, `IITC.map.tiles.tileParamsWarningTemplate`).
+
+For more details, see the documentation: [IITC.map Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.map.html)
