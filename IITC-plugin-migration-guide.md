@@ -206,6 +206,13 @@ For legacy support, IITC intercepts old `window.` function calls, redirecting th
   - `window.convertTextToTableMagic` - moved to `IITC.utils.textToTable`
   - `window.teamStringToId` - moved to `IITC.utils.getTeamId`
 
+### Added in IITC-CE v0.43.0
+
+Two more environment helpers joined the namespace, and keep working under their old names as aliases:
+
+  - `window.isSmartphone` - moved to `IITC.utils.isSmartphone`
+  - `window.isSystemPlayer` - moved to `IITC.utils.isSystemPlayer`
+
 
 
 ## Search API
@@ -527,3 +534,49 @@ The data request's renderer instance is now `IITC.map.request.renderer` (was `ma
 Default link/field styles are exposed as `IITC.map.Renderer.LINK_STYLE` and `IITC.map.Renderer.FIELD_STYLE`, and HTML strings as overridable templates (`IITC.map.layerOffWarningTemplate`, `IITC.map.osmAttributionTemplate`, `IITC.map.tiles.tileParamsWarningTemplate`).
 
 For more details, see the documentation: [IITC.map Documentation](https://iitc-ce.github.io/ingress-intel-total-conversion/IITC.map.html)
+
+
+
+## Smartphone API
+
+**Planned to be implemented in IITC-CE v0.43.0**
+
+The smartphone boot hooks have moved from the `window.*` namespace to `IITC.smartphone`. As with previous migrations, the old globals keep working as live two-way aliases, so existing plugins are not broken, but updating to the new names is recommended.
+
+### Changes to `window.*` functions and variables
+
+- **Moved to `IITC.smartphone` with renaming:**
+
+  - `window.runOnSmartphonesBeforeBoot` - moved to `IITC.smartphone.runBeforeBoot`
+  - `window.runOnSmartphonesAfterBoot` - moved to `IITC.smartphone.runAfterBoot`
+
+- **Deprecated:**
+
+  - `window.smartphone` - deliberately left out of the namespace. It survives only as the holder of `mapButton` and `sideButton` (see below)
+  - `window.setupStyles` - the rules it used to inject styled an element that no longer exists, so it is now empty. It is still called during sidebar setup and remains available as an extension point
+
+### Switching panes instead of clicking the buttons
+
+Plugins that open the map or info pane by clicking the buttons:
+
+```javascript
+window.smartphone.mapButton.click();
+```
+
+should ask the pane switcher directly instead:
+
+```javascript
+window.show('map'); // or window.show('info')
+```
+
+Both buttons now carry a `data-channel` attribute, the same way chat tabs do, so the element can also be found without `window.smartphone`:
+
+```javascript
+document.querySelector('#chatcontrols a[data-channel="map"]');
+```
+
+`window.smartphone.mapButton` and `window.smartphone.sideButton` keep returning jQuery objects, so `.click()` on them still works.
+
+### `window.show` re-applies the pane that is already open
+
+`window.show(id)` used to return immediately when the requested pane was already the current one. It now always re-applies that pane's state, and only skips hiding the other panes and firing the `paneChanged` hook.
