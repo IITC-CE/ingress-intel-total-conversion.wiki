@@ -537,23 +537,22 @@ For more details, see the documentation: [IITC.map Documentation](https://iitc-c
 
 
 
-## Smartphone API
+## Smartphone layout changes
 
 **Planned to be implemented in IITC-CE v0.43.0**
 
-The smartphone boot hooks have moved from the `window.*` namespace to `IITC.smartphone`. As with previous migrations, the old globals keep working as live two-way aliases, so existing plugins are not broken, but updating to the new names is recommended.
+The smartphone layout no longer patches other modules at runtime, and its remaining internals left the `window.*` namespace. This adds no new public API: the parts plugins actually reached for are covered by `IITC.utils`, by `window.show` and by a `data-channel` attribute on the pane buttons.
 
 ### Changes to `window.*` functions and variables
 
-- **Moved to `IITC.smartphone` with renaming:**
+- **Removed:**
 
-  - `window.runOnSmartphonesBeforeBoot` - moved to `IITC.smartphone.runBeforeBoot`
-  - `window.runOnSmartphonesAfterBoot` - moved to `IITC.smartphone.runAfterBoot`
+  - `window.runOnSmartphonesBeforeBoot` and `window.runOnSmartphonesAfterBoot` - boot plumbing that only IITC itself ever called, once each. They now live inside the `IITC.smartphone` namespace as internal members and are not part of the public API
 
 - **Deprecated:**
 
-  - `window.smartphone` - deliberately left out of the namespace. It survives only as the holder of `mapButton` and `sideButton` (see below)
-  - `window.setupStyles` - the rules it used to inject styled an element that no longer exists, so it is now empty. It is still called during sidebar setup and remains available as an extension point
+  - `window.smartphone` - kept only as the holder of `mapButton` and `sideButton` (see below)
+  - `window.setupStyles` - now empty. The layout rules it used to compute in JS became CSS custom properties long ago, and the last ones left styled an element that no longer exists. It is still called during sidebar setup and remains available as an extension point
 
 ### Switching panes instead of clicking the buttons
 
