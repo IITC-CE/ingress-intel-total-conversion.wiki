@@ -8,9 +8,8 @@
 * [[Guide on how to migrate data from an legacy version of IITC Mobile]]
 * [[Reporting Bugs]]
 * [[Plugins]] 
-  <details><summary>(<i>click to expand </i>)</summary>
 
-  Cache (Data caching to prevent reloading)
+  <b>Cache (Data caching to prevent reloading)</b>
   * [[Cache viewed portals on map]]
 
   <b>Controls (Map controls/widgets)</b>
@@ -90,7 +89,6 @@
   * [[Uniques|Plugins-Uniques]]
   * [[Privacy view on Intel]]
   * [[Machina Tools]]
-  </details>
 
 ---
 
