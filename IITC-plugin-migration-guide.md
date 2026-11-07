@@ -499,7 +499,7 @@ For more details, see the documentation: [IITC.chat Documentation](https://iitc-
 
 ## Map API
 
-**Planned to be implemented in IITC-CE v0.43.0**
+**Introduced in IITC-CE v0.43.0**
 
 The `IITC.map` API replaces the scattered `window.*` map globals with a structured namespace: `IITC.map`, `IITC.map.tiles`, and the classes `IITC.map.Cache`, `IITC.map.Renderer`, `IITC.map.Request` and `IITC.map.DebugTiles`. As with previous migrations, every old `window.*` global keeps working as a live two-way alias, so existing plugins are not broken, but updating to the new names is recommended.
 
@@ -539,7 +539,7 @@ For more details, see the documentation: [IITC.map Documentation](https://iitc-c
 
 ## Smartphone layout changes
 
-**Planned to be implemented in IITC-CE v0.43.0**
+**Introduced in IITC-CE v0.43.0**
 
 The smartphone layout no longer patches other modules at runtime, and its remaining internals left the `window.*` namespace. This adds no new public API: the parts plugins actually reached for are covered by `IITC.utils`, by `window.show` and by a `data-channel` attribute on the pane buttons.
 
