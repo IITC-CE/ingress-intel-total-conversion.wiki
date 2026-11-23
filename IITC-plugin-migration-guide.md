@@ -346,7 +346,7 @@ For more details, see the documentation: [IITC.statusbar Documentation](https://
 
 ## Portal API
 
-**Planned to be implemented in IITC-CE v0.43.0**
+**Introduced in IITC-CE v0.43.0**
 
 The `IITC.portal` API replaces the scattered `window.getPortal*`, `window.*Portal*`, `window.portalDetail`, `window.*Highlighter*` and `window.*Marker*` globals with a structured namespace, split into `IITC.portal`, `IITC.portal.display`, `IITC.portal.display.tools`, `IITC.portal.highlighter`, `IITC.portal.marker` and `IITC.portal.details`. As with previous migrations, every old `window.*` global keeps working as a live two-way alias to its new namespace member, so existing plugins are not broken, but updating to the new names is recommended.
 
@@ -456,7 +456,7 @@ For more details, see the documentation: [IITC.portal Documentation](https://iit
 
 ## Chat API
 
-**Planned to be implemented in IITC-CE v0.43.0**
+**Introduced in IITC-CE v0.43.0**
 
 The chat-panel UI framework has moved from the `window.chat` namespace to `IITC.chat`.
 
