@@ -5,6 +5,7 @@ the user guide covers the following topics:
 - [Map Display](#map-display)
 - [Map Status / Updates](#map-status)
 - [Sidebar](#sidebar)
+- [Common questions](#common-questions)
 - [Bugs and help requests](#reporting-bugs--i-need-more-help)
 - [Plugins](#plugins)
 
@@ -74,6 +75,29 @@ It also shows which portals are being loaded/shown. Zoom in to see lower level p
 
 **Failures:** If a data request failed, it is retried once. Only if the retry fails as well, a _failure_ message is shown in the map status. You can either wait for the next automatic update or move the map a little. Also try to zoom in to request less data, which makes it less likely that the servers fail. The failure counter is reset on the next auto update or if you move the map.
 
+## No portals on the map
+- Check that the portal layers are turned on in the layer chooser.
+- Look at the map status in the bottom right corner: some requests may have failed. Move the map or wait for the next update.
+- Niantic may have changed the Intel map in a way that broke IITC. Reload the page; if that doesn't help, check the [IITC News](https://t.me/iitc_news) channel.
+
+## Debug data tiles
+The _DEBUG Data Tiles_ layer shows how map data is loaded. The data comes from the server in square tiles.
+
+The **outline** shows the state of the request:
+- Blue: requested, waiting for the response
+- Grey: queued, waiting for other requests to finish
+- Green: request succeeded, or cached data is fresh
+- Red: dark red for a failed request, lighter red for a timeout of a single tile
+
+The **fill** shows the state of the data:
+- Blue: requested, waiting for the response
+- Grey: queued, waiting for other requests to finish
+- Green: request succeeded
+- Yellow: data from cache
+- Red: request failed and there is no cached data
+
+The map status summarises this: _Done_ if all requests succeeded (all green outlines), _Out of date_ if some failed but cached data was used (red outline, yellow fill), _Error_ if some failed with no cached data (red outline, red fill). Its tooltip gives more details.
+
 
 
 # Sidebar
@@ -140,6 +164,24 @@ The nickname to the left and right show who deployed this resonator. The bars in
   - Ornaments Opt - allows you to hide some of the ornament types on the map.
   - Permalink - use it to show your current map view to others. Does not select a portal. Works with the normal intel map, too.
   - Region scores - displays the faction scores of the region currently open on the map.
+
+
+
+# Common questions
+## Will I be banned for using IITC?
+IITC, like any unofficial software, is against the Ingress Terms of Service. However, Niantic has tolerated IITC for many years.
+We don't know of confirmed bans for using IITC alone: when players report a ban, it usually turns out to be for something else, such as GPS spoofing, bots, or sharing an account.
+
+Still, be careful: don't post IITC screenshots in official Ingress channels.
+
+## Isn't using IITC cheating?
+IITC only shows data that the Ingress servers already send to the Intel map in your browser, in a more convenient form.
+The same data can be seen in the browser's developer tools.
+IITC is available to both factions, so neither side gets an advantage from it.
+
+## Can I use IITC for Pokémon GO?
+No. IITC shows the Ingress Intel map, and Ingress portals no longer match Pokémon GO PokéStops and Gyms: the location databases of the two games have drifted far apart.
+A Pokémon GO account also can't sign in to the Intel map.
 
 
 
