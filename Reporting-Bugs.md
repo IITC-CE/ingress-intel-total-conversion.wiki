@@ -1,3 +1,10 @@
+# A plugin is broken
+Plugins from the [Community plugins](https://iitc.app/community_plugins) list and other third-party plugins are made by their authors, not by the IITC team.
+If such a plugin stops working, report it to its author: the plugin's page on the website has links to its homepage and issue tracker.
+
+Report here only problems with IITC itself and with the plugins from the [official list](https://iitc.app/userscripts).
+
+# Reporting a bug
 
 **Try these steps before reporting**:
 - Update the IITC and all its plugins.
